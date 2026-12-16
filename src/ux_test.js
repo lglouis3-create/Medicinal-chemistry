@@ -445,6 +445,12 @@ const NAMES = ['Zylonol', 'Quarbate', 'Fenmorine'];
     await page.keyboard.press('Escape');
     const closed = await page.evaluate(() => !document.getElementById('navmenu').classList.contains('open') && document.activeElement && document.activeElement.id === 'navmore');
     check(opened && closed, `${w} px: More opens its menu with the focus inside, and Escape closes it back onto More`, JSON.stringify([opened, closed]));
+    // choosing a tab from the menu by keyboard leaves the focus on More, not lost on the page
+    await page.keyboard.press('Enter');
+    await page.evaluate(() => { const b = document.querySelector('#navmenu button[data-v="settings"]'); if(b) b.focus(); });
+    await page.keyboard.press('Enter');
+    const kb = await page.evaluate(() => ({view: VIEW, focus: document.activeElement && document.activeElement.id, open: document.getElementById('navmenu').classList.contains('open')}));
+    check(kb.view === 'settings' && kb.focus === 'navmore' && !kb.open, `${w} px: a tab chosen from the menu with Enter leaves the focus on More`, JSON.stringify(kb));
     await L.tab(page, 'topics');
     const sizes = await page.evaluate(() => {
       const hs = sel => [...document.querySelectorAll(sel)].filter(b => b.offsetParent).map(b => Math.round(b.getBoundingClientRect().height));
@@ -460,8 +466,10 @@ const NAMES = ['Zylonol', 'Quarbate', 'Fenmorine'];
     // an answered question: the explanation sits beside its mark, and Next question is on screen
     const q = await page.evaluate(async () => {
       const t = TOPICS[0]; startQuiz(t.id, t.subs[0].id);
-      let tries = 0; while(Q.current && Q.current.type && tries++ < 20){ startQuiz(t.id, null); }
-      if(!Q.current || Q.current.type) return {none: true};
+      // a one-answer option question (not a typed or select-all one, which answer() does not take)
+      const plain = () => Q.current && !Q.current.type && !isMulti(Q.current);
+      let tries = 0; while(Q.current && !plain() && tries++ < 40){ startQuiz(t.id, null); }
+      if(!plain()) return {none: true};
       const wrong = Q.order.findIndex(oi => !Q.current.options[oi].correct); answer(wrong < 0 ? 0 : wrong);
       await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
       const row = document.querySelector('#v-quiz .wrow'), mark = row.querySelector('.mark'), txt = row.querySelector('.wtxt');
@@ -470,7 +478,7 @@ const NAMES = ['Zylonol', 'Quarbate', 'Fenmorine'];
       const nb = document.getElementById('btnNext').getBoundingClientRect();
       return {beside: Math.abs(tr.top - mr.top) < 6 && tr.left > mr.right, next: nb.top >= 0 && nb.bottom <= innerHeight + 1, nb: Math.round(nb.top)};
     });
-    if(q.none) L.skip(`${w} px: the answer screen`, 'no option question in the first topic');
+    if(q.none) L.skip(`${w} px: the answer screen`, 'no one-answer option question in the first topic');
     else {
       check(q.beside, `${w} px: an option's explanation starts beside its mark, not on the line below`, JSON.stringify(q));
       check(q.next, `${w} px: with the explanations open, Next question is on screen at the top of the page`, JSON.stringify(q));
