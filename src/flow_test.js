@@ -35,7 +35,7 @@ const text = (page, sel) => page.$eval(sel, el => el.textContent.replace(/\s+/g,
 // the core's own Start buttons on Topics (a feature module may add Starts of its own,
 // such as chained-problem-sets' fixed sets, which the filters do not apply to)
 const CORE_STARTS = '#v-topics button[data-t], #v-topics #sweepWeighted, #v-topics #sweepAll, #v-topics #sweepFiltered';
-const go = (page, v) => page.click(`#nav button[data-v="${v}"]`);
+const go = (page, v) => L.tab(page, v);
 const qState = page => page.evaluate(() => Q ? {
   pool: Q.pool.map(q => q.id).sort(), sweep: Q.sweep ? Q.sweep.slice() : null,
   label: Q.label, current: Q.current ? Q.current.id : null} : null);
@@ -253,7 +253,11 @@ const fresh = async browser => {
     await page.click('#startExam');
     const n = await page.evaluate(() => EX.qs.length);
     await page.evaluate(() => {
-      const pick = (q, right) => isMulti(q)
+      // a typed item on a paper with exams[].typed: what is typed or picked for it, as exam_typed.js keeps it
+      const pick = (q, right) => q.type === 'blank' ? (right ? q.accept[0] : 'zzzz not the answer')
+        : q.type === 'numeric' ? String(right ? q.answer : q.answer + 1000)
+        : q.type === 'match' ? q.pairs.map((p, i) => right ? i : (i + 1) % q.pairs.length)
+        : isMulti(q)
         ? (right ? q.options.map((o, i) => i).filter(i => q.options[i].correct) : [q.options.findIndex(o => !o.correct)])
         : q.options.findIndex(o => !!o.correct === right);
       EX.picks[0] = pick(EX.qs[0], true); EX.picks[1] = pick(EX.qs[1], false);

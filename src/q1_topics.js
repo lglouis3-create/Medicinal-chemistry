@@ -1,6 +1,6 @@
 const TOPICS = [
  {id:'cyp', name:'CYP450', prof:'Sikazwe', open:true,
-  cite:'Lecture #13 — MCMet-9_15_2026.pdf (60 slides)',
+  cite:'Lecture #13 — MCMet-9_15_2026.pdf (60 slides)', label:'Lecture 13 · 60 slides',
   subs:[
    {id:'why',  name:'Why CYPs matter',                cite:'slides 5–7'},
    {id:'char', name:'Characteristics & nomenclature', cite:'slides 8–10'},
@@ -13,7 +13,7 @@ const TOPICS = [
    {id:'cases',name:'Cases & applied reasoning',      cite:'slides 43–59'}]},
 
  {id:'fgdm', name:'Functional groups & metabolism', prof:'Sikazwe',
-  cite:'Lecture #14 — MCMet-9_16_2026.pdf, slides 5–31',
+  cite:'Lecture #14 — MCMet-9_16_2026.pdf, slides 5–31', label:'Lecture 14 · slides 5–31',
   subs:[
    {id:'hc',   name:'Hydrocarbons & halogenated groups', cite:'slides 5–7, 21'},
    {id:'namide',name:'Amines & amides',                  cite:'slides 8–11'},
@@ -25,7 +25,7 @@ const TOPICS = [
    {id:'p2map',name:'Phase 2 map: group → enzyme → cofactor', cite:'slides 29–30'}]},
 
  {id:'factors', name:'Factors influencing metabolism', prof:'Sikazwe',
-  cite:'Lecture #14 — MCMet-9_16_2026.pdf, slides 32–67',
+  cite:'Lecture #14 — MCMet-9_16_2026.pdf, slides 32–67', label:'Lecture 14 · slides 32–67',
   subs:[
    {id:'pd',   name:'Parent drug: dose, route, transport', cite:'slides 33–39'},
    {id:'phys', name:'Physiological: age, disease, genetics',cite:'slides 41–50'},
@@ -33,7 +33,7 @@ const TOPICS = [
    {id:'inhib',name:'Extrinsic: inhibition & grapefruit',   cite:'slides 59–66'}]},
 
  {id:'elim', name:'Elimination', prof:'Sikazwe',
-  cite:'Lecture #15 — MCMet-9_17_2026.pdf, slides 4–27',
+  cite:'Lecture #15 — MCMet-9_17_2026.pdf, slides 4–27', label:'Lecture 15 · slides 4–27',
   subs:[
    {id:'routes',name:'Routes & their ranking',      cite:'slides 5–8, 21–26'},
    {id:'renal', name:'Renal factors',               cite:'slides 9–13'},
@@ -41,7 +41,7 @@ const TOPICS = [
    {id:'hep',   name:'Biliary route & recycling',   cite:'slides 16–20'}]},
 
  {id:'tox', name:'Toxicity', prof:'Sikazwe',
-  cite:'Lecture #15 — MCMet-9_17_2026.pdf, slides 28–66',
+  cite:'Lecture #15 — MCMet-9_17_2026.pdf, slides 28–66', label:'Lecture 15 · slides 28–66',
   subs:[
    {id:'causes',name:'Causes & toxicophores',       cite:'slides 29–30'},
    {id:'mech',  name:'Toxicity mechanisms',         cite:'slides 31–44'},
@@ -50,7 +50,7 @@ const TOPICS = [
    {id:'def',   name:'Defense & antidotes',         cite:'slides 59–64'}]},
 
  {id:'dmfound', name:'Metabolism foundations', prof:'Sikazwe',
-  cite:'Lecture #10 — MCMet-9_4_26-9_9_26.pdf',
+  cite:'Lecture #10 — MCMet-9_4_26-9_9_26.pdf', label:'Lecture 10',
   subs:[
    {id:'analysis',name:'What metabolism is & does',  cite:'slides 5–9'},
    {id:'phases',  name:'Phases, patterns & enzymes', cite:'slides 11–17'},
@@ -59,7 +59,7 @@ const TOPICS = [
    {id:'ddi',     name:'Induction / inhibition DDIs',cite:'slides 47–56'}]},
 
  {id:'paths', name:'Phase 1 & Phase 2 pathways', prof:'Sikazwe',
-  cite:'Lecture #11 — MCMet-9_10_26.pdf',
+  cite:'Lecture #11 — MCMet-9_10_26.pdf', label:'Lecture 11',
   subs:[
    {id:'cypox', name:'CYP oxidations',        cite:'slides 11–20'},
    {id:'nonc',  name:'Non-CYP oxidations',    cite:'slides 21–28'},
@@ -68,7 +68,7 @@ const TOPICS = [
    {id:'p2',    name:'Phase 2 conjugations',  cite:'slides 42–62'}]},
 
  {id:'fgs', name:'Functional groups', prof:'Sikazwe',
-  cite:'MCFGs8_1718_26.pdf (96 slides) + PTI Study Aid',
+  cite:'MCFGs8_1718_26.pdf (96 slides) + PTI Study Aid', label:'Functional groups lectures · 96 slides + PTI study aid',
   subs:[
    {id:'ident', name:'Identify the FGs in a drug',       cite:'slides 56–57'},
    {id:'hc',    name:'Hydrocarbons & halogenated',     cite:'slides 9–23'},
@@ -81,30 +81,30 @@ const TOPICS = [
    {id:'edg',   name:'Electron-donating vs withdrawing',cite:'slide 94'}]},
 
  {id:'stereo', name:'Stereochemistry', prof:'Yendapally',
-  cite:'081926_Stereochemistry.pdf (33 slides)',
+  cite:'081926_Stereochemistry.pdf (33 slides)', label:'Stereochemistry lecture · 33 slides',
   subs:[{id:'rs', name:'Assigning R and S', cite:'slides 7–13'},
         {id:'terms', name:'Isomer vocabulary', cite:'slides 14–27'}]},
 
  {id:'disc', name:'Drug discovery, SAR & bioisosterism', prof:'Yendapally',
-  cite:'082026_Drugdiscovery.pdf · 082426_IntroductiontoSAR.pdf · 082626_Bioisosterism.pdf',
+  cite:'082026_Drugdiscovery.pdf · 082426_IntroductiontoSAR.pdf · 082626_Bioisosterism.pdf', label:'Drug discovery, intro to SAR and bioisosterism lectures',
   subs:[{id:'sources', name:'Sources of drugs, uses & biologics', cite:'drug discovery deck'},
         {id:'approach', name:'The six discovery approaches', cite:'drug discovery deck'},
         {id:'sar', name:'Structure–activity relationship', cite:'SAR deck'},
         {id:'bio', name:'Bioisosterism', cite:'bioisosterism deck slides 3–17'}]},
 
  {id:'recept', name:'Drug–receptor interactions', prof:'Yendapally',
-  cite:'082426_DrugReceptorInteractions.pdf · 082426_ReviewAminoacids.pdf',
+  cite:'082426_DrugReceptorInteractions.pdf · 082426_ReviewAminoacids.pdf', label:'Drug–receptor interactions and amino acid review',
   subs:[{id:'bonds', name:'Bond types & strength', cite:'slides 3–8'},
         {id:'aa', name:'Amino acid side chains', cite:'amino acid review deck'}]},
 
  {id:'physchem', name:'Physicochemical properties', prof:'Yendapally',
-  cite:'082726_ / 090226_ / 090326_PhysicochemicalProp1-3.pdf',
+  cite:'082726_ / 090226_ / 090326_PhysicochemicalProp1-3.pdf', label:'Physicochemical properties lectures 1–3',
   subs:[{id:'acidbase', name:'Acidic, basic & neutral groups', cite:'Prop 1, slides 11–22'},
         {id:'ionization', name:'Degree of ionization & pH', cite:'Prop 1, slides 24–41; practice answers 082726_PracticeProblemAnswers.pdf'},
         {id:'logp', name:'Partition coefficient & solubility', cite:'Prop 2–3'}]},
 
  {id:'admet', name:'ADMET: absorption & distribution', prof:'Yendapally',
-  cite:'090326_/090426_ADMETAbsorption I–II.pdf · 090426_Distribution.pdf',
+  cite:'090326_/090426_ADMETAbsorption I–II.pdf · 090426_Distribution.pdf', label:'ADMET absorption I–II and distribution lectures',
   subs:[{id:'trans', name:'Efflux & influx transporters', cite:'Absorption I, slides 10–36'},
         {id:'ddi', name:'Absorption drug–drug interactions', cite:'Absorption II'},
         {id:'prodrug', name:'Prodrugs & what they are for', cite:'Absorption II'},

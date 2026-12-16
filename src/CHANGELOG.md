@@ -8,6 +8,14 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-16 (easier to use on a phone)
+- After an answer, each explanation starts beside its ✓ or ✗, and Next question stays on screen while you read.
+- The tab bar shows Topics, Quiz, Exam sim, Atlas and Guides; the other tabs are under More.
+- Filter chips, Start buttons and Switch are larger to tap.
+- The keyboard outline and the green and amber text are darker and easier to read.
+- Each topic is labelled by its lecture and slides instead of a file name.
+- What's new is one line until you open it.
+
 ## 2026-11-01 (the 09/21 questions, and the shared drill engine)
 - Slide references that pointed at the wrong lecture now name the right one (9 places).
 - The site opens without asking for a name; wide tables scroll inside their own box on a phone.

@@ -166,5 +166,5 @@ const COURSE = {
       ['rx_gluc_sulf',           ['UGT', 'STs', 'Morphine 6-O-Glucuronide', 'Labetolol sulfate']],
     ],
   },
-  kit: {core:'cad669b'},   // lglouis3-create/exam-drill-kit main (pull request #51)
+  kit: {core:'15d9587'},   // lglouis3-create/exam-drill-kit branch claude/design-check-fixes-2026-12-16 (pull request #119); set to its merge commit when it merges
 };
