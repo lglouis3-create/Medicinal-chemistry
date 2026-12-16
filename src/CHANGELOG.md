@@ -8,6 +8,11 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-16 (dark mode)
+
+- Dark mode: pick Match device, Light or Dark next to Switch, or in Settings.
+- Match device follows your phone's or computer's own light or dark setting.
+
 ## 2026-12-16 (easier to use on a phone)
 - After an answer, each explanation starts beside its ✓ or ✗, and Next question stays on screen while you read.
 - The tab bar shows Topics, Quiz, Exam sim, Atlas and Guides; the other tabs are under More.

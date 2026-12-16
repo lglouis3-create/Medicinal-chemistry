@@ -166,5 +166,6 @@ const COURSE = {
       ['rx_gluc_sulf',           ['UGT', 'STs', 'Morphine 6-O-Glucuronide', 'Labetolol sulfate']],
     ],
   },
-  kit: {core:'6d82f4c'},   // lglouis3-create/exam-drill-kit main after pull request #119 (design check fixes)
+  features: {theme: {version: 'v1'}},   // dark mode, switched on 2026-12-16 on Louis's yes (design check fix 7)
+  kit: {core:'56bc260'},   // lglouis3-create/exam-drill-kit main after pull request #20 (theme)
 };
