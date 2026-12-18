@@ -493,3 +493,6 @@ list; the three test defects above and `scheduler_test.js`'s fixed file name.
 - Course branch `claude/explain-it` (a91ab4e): `src/features/explain-it/` (the module's current/), `src/explain_it.js` (seven CYP3A4 cards on guide section gobj-2, every answer from guide.js Lecture 13 Objective 2: slides 14-17, 20, 26, 30-34 and its (T) points), and the module on in `course.js`. Not merged: it waits for Louis's yes.
 - Preview: `preview-explain/` on main, built from that branch (it also carries the Exam filter and design changes waiting in `preview/`), so the design check's `preview/` is not overwritten. Live page unchanged.
 - run_checks.sh on the branch: 14 PASS, 0 FAIL, 27 NOT RUN, 1 REPORT. The 27 NOT RUN: 25 browser checks (this container has no Playwright browser), `cite_check.py` (no lecture PDFs), `state_check.js` (shallow clone). REPORT: `explain_check.js` 363 of 479, as before.
+
+## 2026-12-18 (Explain it preview rebuilt)
+- preview-explain/ rebuilt from branch claude/explain-it after two independent reviews of the kit module (heading levels, folded exam rows, copy fallback, focus, plain-text rule). Live page and preview/ unchanged. Checks: run_checks.sh 14 PASS, 0 FAIL, 1 REPORT (explain_check 363 of 479, unchanged); browser checks NOT RUN here (no browser in this container), they run in the kit's CI.
