@@ -23,7 +23,7 @@ QUESTIONS.push(
    why:'CYP2D6 is one of the smallest slices of the expression pie, 2% on slide 14 and 3% on slide 26. Choosing it mixes up its large share of clinical drugs, 20% on slide 16, with the small amount of the enzyme the liver holds.'},
   {t:'CYP2C9', correct:false,
    why:'CYP2C9 is the second slice of the expression pie at 15% on slide 14, behind CYP2E1 at 21%. Stopping at CYP2C9 comes from treating the largest CYP2C member as the largest isoform overall.'}],
- teach:'Two pies answer two different questions: slide 14 gives the share of the liver\'s CYP each isoform makes up, where CYP2E1 is the largest slice at 21% and CYP3A4 is 11%, and slide 16 gives the share of clinical drugs each isoform metabolises, where CYP3A4/5 leads at 30% and CYP2E1 is 3%. Slide 30 puts CYP3A4 at one third of liver CYP isoforms as well as one third of drugs. An item quoting slide 30 therefore keys CYP3A4 for both, while an item naming the expression breakdown keys CYP2E1.',
+ teach:'Two pies answer two different questions: slide 14 gives the share of the liver\'s CYP each isoform makes up, where CYP2E1 is the largest slice at 21% and CYP3A4 is 11%, and slide 16 gives the share of clinical drugs each isoform metabolises, where CYP3A4/5 leads at 30% and CYP2E1 is 3%. Slide 30 puts CYP3A4 at one third of liver CYP isoforms as well as one third of drugs. So slide 30 gives CYP3A4 for both, while the slide 14 expression breakdown gives CYP2E1 as the largest share of liver CYP.',
  cite:'Lecture #13 (MCMet-9_15_2026.pdf) slides 14, 16, 30'},
 
 {id:'ta-2', dupOf:'cyp-e4', prof:'Sikazwe', tier:'new', topic:'cyp', sub:'expr', concept:'tell-expr-vs-drugshare',
@@ -38,7 +38,7 @@ QUESTIONS.push(
    why:'CYP2D6 is second on the drug-share pie at 20% (slide 16; 21% on slide 26), behind CYP3A4/5 at 30%. Reaching for it comes from holding its heavy substrate load without holding that CYP3A4/5 carries more.'},
   {t:'CYP2C9', correct:false,
    why:'CYP2C9 metabolises 13% of clinical drugs on slide 16. It is the largest single CYP2C member on both pies, and picking it treats that subfamily lead as the overall lead.'}],
- teach:'Slide 16 ranks isoforms by the share of clinical drugs they metabolise: CYP3A4/5 30%, CYP2D6 20%, CYP2C9 13%, CYP1A2 9%. Slide 14 ranks them by share of liver CYP expressed: CYP2E1 21%, CYP2C9 15%, CYP2C8 12%, CYP3A4 11%. The most abundant enzyme and the busiest enzyme are different isoforms, and a question keys whichever pie it names.',
+ teach:'Slide 16 ranks isoforms by the share of clinical drugs they metabolise: CYP3A4/5 30%, CYP2D6 20%, CYP2C9 13%, CYP1A2 9%. Slide 14 ranks them by share of liver CYP expressed: CYP2E1 21%, CYP2C9 15%, CYP2C8 12%, CYP3A4 11%. The most abundant enzyme and the busiest enzyme are different isoforms, so the answer depends on which pie is named.',
  cite:'Lecture #13 (MCMet-9_15_2026.pdf) slides 14, 16, 30'},
 
 {id:'ta-3', dupOf:'cyp-c3', prof:'Sikazwe', tier:'new', topic:'cyp', sub:'char', concept:'tell-family-subfamily-allele',
@@ -335,7 +335,7 @@ QUESTIONS.push(
    why:'UM is one of the two extremes on slide 40: CYP2D6 gene duplications, too rapid metabolism, no response at ordinary dosage. Choosing it mistakes the fast end of the range for the middle.'},
   {t:'Poor metaboliser (PM)', correct:false,
    why:'PM is the other extreme on slide 40: no CYP2D6, too slow metabolism, too high drug levels. Picking it treats the slow end of the range as the reference point.'}],
- teach:'Slide 26 lists the four phenotypes UM, EM, IM and PM, and slide 40 describes the two extremes, PM with no CYP2D6 and UM with gene duplications. The lectures of 09/15 and 09/16 name the intermediate metaboliser as the normal phenotype, and an exam written from these lectures keys IM. The pharmacogenomics textbook convention makes the extensive metaboliser normal; that conflict is real, and the lecture wording is the one to give here.',
+ teach:'Slide 26 lists the four phenotypes UM, EM, IM and PM, and slide 40 describes the two extremes, PM with no CYP2D6 and UM with gene duplications. The lectures of 09/15 and 09/16 name the intermediate metaboliser as the normal phenotype. The pharmacogenomics textbook convention makes the extensive metaboliser normal.',
  cite:'Lecture #13 (MCMet-9_15_2026.pdf) slides 26, 40; Lecture #14 (MCMet-9_16_2026.pdf) slide 49; lecture audio 09/15 and 09/16'},
 
 {id:'ta-22', dupOf:'sa-cyp-6', prof:'Sikazwe', tier:'new', topic:'cyp', sub:'poly', concept:'tell-pm-active-vs-prodrug',

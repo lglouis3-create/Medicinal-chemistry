@@ -12,7 +12,7 @@ const REFERENCE_HTML = `
 <tr><td>-CO<sub>2</sub>H</td><td>Acyl synthetase</td><td>Acetyl-CoA + glycine or glutamine</td><td>Amino acid conjugate</td></tr>
 <tr><td>-OH, -NH<sub>2</sub>, -SH</td><td>Methyltransferases (MTs)</td><td>S-adenosylmethionine (SAM)</td><td>Methylated product</td></tr>
 </tbody></table>
-<p class="sub">Lecture #11 slides 46–57; Lecture #14 slides 29–30. NAT2 is polymorphic: slow and fast acetylators. The two decks differ on two rows: the Lecture 14 table lists only -OH for sulfotransferases and only -NH<sub>2</sub> for N-acetyltransferases, while Lecture 11 slide 47 adds aromatic amines for sulfotransferases and Lecture 11 names sulfonamides for NAT. A question drawn from Lecture 14 follows its table.</p>
+<p class="sub">Lecture #11 slides 46–57; Lecture #14 slides 29–30. NAT2 is polymorphic: slow and fast acetylators. The two decks differ on two rows: the Lecture 14 table lists only -OH for sulfotransferases and only -NH<sub>2</sub> for N-acetyltransferases, while Lecture 11 slide 47 adds aromatic amines for sulfotransferases and Lecture 11 names sulfonamides for NAT.</p>
 
 <h3>Phase 2: how to carry the target group without another list</h3>
 <p class="prose">The six enzyme names and their six cofactors are the part most people already hold. The target groups follow from those by two rules, read off the Lecture 14 slide 29–30 table.</p>
@@ -223,7 +223,7 @@ Dietary: cruciferous indoles, PAHs from smoked food. Industrial: dioxin, PCBs.</
 {{fig:fgd_ring_5_2n|Five-sided, two N, slide 79}}
 {{fig:fgd_ring_6_n|Six-sided, one N, slide 82}}
 {{fig:fgd_ring_6_2n_1|Six-sided, two N, slide 83}}
-<p class="sub">Functional group deck slides 73&ndash;88. Saturated versus aromatic is the distinction the questions keep returning to: pyrrole against pyrrolidine, pyridine against piperidine, pyrazine against piperazine. The aromatic ring's nitrogen lone pair is tied up in the ring system, which is why it is far less basic than the saturated equivalent.</p>
+<p class="sub">Functional group deck slides 73&ndash;88. Saturated versus aromatic separates each of these pairs: pyrrole against pyrrolidine, pyridine against piperidine, pyrazine against piperazine. The aromatic ring's nitrogen lone pair is tied up in the ring system, which is why it is far less basic than the saturated equivalent.</p>
 
 <h3>Electron-donating and electron-withdrawing groups</h3>
 {{fig:fgd_edg_ewg|EDGs against EWGs, functional group deck slide 94}}

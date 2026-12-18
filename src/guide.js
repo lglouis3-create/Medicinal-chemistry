@@ -166,7 +166,7 @@ const GUIDE_HTML = `
 <li>(T) Epoxidation: TRUE, &ldquo;P450 can give you these epoxides&rdquo;.</li>
 <li>(T) Dehalogenation: TRUE, CYPs remove halogens (all point 9).</li>
 <li>Answer: TRUE.</li>
-<li>His PollEv &ldquo;All enzymes below play a role in phase 1 biotransformations, EXCEPT:&rdquo; (Cyps / EH / MAO / UGTs / FMO) keys UGTs:</li>
+<li>His PollEv &ldquo;All enzymes below play a role in phase 1 biotransformations, EXCEPT:&rdquo; (Cyps / EH / MAO / UGTs / FMO) has the answer UGTs:</li>
 <li>(T) &ldquo;UGTs are there for phase two&rdquo;, the separate slice on slide 6 (point 2).</li>
 <li>CYP and FMO oxidise in phase 1 (point 9).</li>
 <li>(T) Epoxide hydrolase (EH) and monoamine oxidase (MAO) are phase 1 too.</li>
@@ -254,7 +254,7 @@ const GUIDE_HTML = `
 <ul>
 <li>Columns 1A2, 2B6, 2C8, 2C19, 2C9, 2D6, 2E1, 3A4,5,7.</li>
 <li>(T) &ldquo;don&rsquo;t spend time trying to memorize these tables&rdquo;; three families, 1, 2 and 3, metabolise most drugs.</li>
-<li>(T) At the subfamily level he answered 2C from this table, which gives 2C three columns ("2C. 2C 2C. Right?"); the slide 16 pie puts 3A4/5 (30%) above 2C8 + 2C9 + 2C19 (25%), so a stem showing the pie keys 3A and a stem built on slide 17 keys 2C.</li>
+<li>(T) At the subfamily level he answered 2C from this table, which gives 2C three columns ("2C. 2C 2C. Right?"); the slide 16 pie puts 3A4/5 (30%) above 2C8 + 2C9 + 2C19 (25%), so the slide 16 pie gives 3A and the slide 17 table gives 2C.</li>
 <li>Slides 21, 23, 25, 27, 29 and 31 are substrate pictures, title only.</li>
 <li>(T) They come from Foye.</li>
 </ul>
@@ -318,7 +318,6 @@ const GUIDE_HTML = `
 <ul>
 <li>Conflict: these lectures (09/15, 09/16) call IM the normal phenotype.</li>
 <li>The textbook convention is EM.</li>
-<li>An exam written from these lectures keys IM.</li>
 </ul>
 </div>
 
@@ -349,7 +348,7 @@ const GUIDE_HTML = `
 <tr><th>Conflict</th><th>Slide 30</th><th>The pies</th></tr>
 <tr><td>Share of liver CYP</td><td>one third</td><td>the slide 14 pie gives 3A4 11% (16% with 3A5 and 3A7), with 2E1 the largest slice</td></tr>
 <tr><td>Share of drugs</td><td>1/3</td><td>agrees (30%)</td></tr>
-<tr><td>Stem that keys it</td><td>A worded stem (&ldquo;one third&rdquo;, &ldquo;largest clinically relevant isoform&rdquo;, &ldquo;first pass&rdquo;) keys 3A4</td><td>A stem showing the slide 14 pie keys 2E1 as most expressed</td></tr>
+<tr><td>Which isoform it gives</td><td>The slide 30 wording (&ldquo;one third&rdquo;, &ldquo;largest clinically relevant isoform&rdquo;, &ldquo;first pass&rdquo;) gives 3A4</td><td>The slide 14 pie gives 2E1 as most expressed</td></tr>
 </table>
 </div>
 
@@ -445,8 +444,8 @@ const GUIDE_HTML = `
 <li>Inducer vs inhibitor in an interaction stem: inducer &rarr; lower substrate level &rarr; less effect; inhibitor &rarr; higher level &rarr; exaggerated effect (slide 32 lists, point 12).</li>
 <li>Omeprazole: an inducer on slides 20 and 33, an inhibitor on slides 32 and 34 (point 13).</li>
 <li>Quinidine: a common inhibitor on slide 32, but N in the GFJ table on slide 35 (points 12 and 14).</li>
-<li>IM vs EM as the normal phenotype: these lectures key IM, the textbook convention is EM (point 9).</li>
-<li>&ldquo;One third of liver CYP&rdquo; vs the slide 14 pie: a worded stem keys 3A4, a stem showing the pie keys 2E1 (point 11).</li>
+<li>IM vs EM as the normal phenotype: these lectures make IM normal, the textbook convention is EM (point 9).</li>
+<li>&ldquo;One third of liver CYP&rdquo; vs the slide 14 pie: the slide 30 wording gives 3A4, the pie gives 2E1 (point 11).</li>
 </ul></div>
 
 <div class="gpoll"><b>Poll or practice item on this objective</b>
@@ -493,7 +492,7 @@ const GUIDE_HTML = `
 <li>(T) "intermediate IM, right, is the normal metabolizer phenotype, intermediate or normal metabolizer phenotype. That's where we want people to be."</li>
 <li>Repeated on 09/16: (T) "intermediate, which is like normal metabolizer."</li>
 <li>The textbook (Foye, the reading on slide 3) uses EM as the normal phenotype; no slide in this deck says so.</li>
-<li>An exam written from these lectures keys IM as normal and EM as fast.</li>
+<li>In these lectures IM is the normal phenotype and EM a fast one.</li>
 <li>(T) "we focus on two extremes."</li>
 </ul>
 </div>
@@ -629,7 +628,7 @@ const GUIDE_HTML = `
 <tr><th>Case (slide)</th><th>What the slide says</th><th>The metabolic reading</th></tr>
 <tr><td>1. Meperidine (57)</td><td>Normeperidine, formed via 3A4/2B6, is half as potent an analgesic but approx. 3 times more potent as a convulsant; renal failure significantly increases its plasma t<sub>1/2</sub>; central nervous system (CNS) excitation tracks its plasma concentration; an end-stage renal disease patient on peritoneal dialysis had myoclonic contractions and a grand mal seizure.</td><td>(T) "That's the alteration of drug activity at play here. It's not similarly acting." The renal half is elimination (Lecture 15).</td></tr>
 <tr><td>2. Clozapine (58)</td><td>A 1A2 &amp; 3A4 substrate. Rifampicin (inducer of 1A2 and 3A) plus isoniazid (general CYP inducer): psychotic exacerbation, lower serum clozapine, resolved by a higher dose. Ciprofloxacin (1A2 inhibitor) in place of rifampicin: level 60% above the previous stable level despite a lower dose; a fluoroquinolone 1A2 inhibitor gave an 80% increase.</td><td>(T) "rifampicin is an inducer of these same isoforms that are supposed to metabolize this ... similar to ... ultra rapid metabolizer phenotype. You also see symptom rebound." Inducer = UM cell for an active drug; inhibitor = PM cell, more exposure to the active parent.</td></tr>
-<tr><td>3. Clopidogrel (59)</td><td>Requires transformation by 2C19 into an active metabolite; carriers of a reduced-function 2C19 allele have lower active-metabolite levels, diminished platelet inhibition, more major adverse cardiovascular events including stent thrombosis; the FDA black box warning recommends but does not mandate testing; about 3% (range 2&ndash;14%) are poor clopidogrel metabolisers, Asians more often than African Americans or Caucasians.</td><td>Prodrug-PM cell. (T) "requiring 2C19 for bioactivation to active drug ... and that failing." Conflict: he closed with "failing due to the 2C19 ... UM type"; the slide's reduced-function allele is the PM picture and slide 46 files reduced prodrug activation under PM, so an exam written from the slides keys PM.</td></tr>
+<tr><td>3. Clopidogrel (59)</td><td>Requires transformation by 2C19 into an active metabolite; carriers of a reduced-function 2C19 allele have lower active-metabolite levels, diminished platelet inhibition, more major adverse cardiovascular events including stent thrombosis; the FDA black box warning recommends but does not mandate testing; about 3% (range 2&ndash;14%) are poor clopidogrel metabolisers, Asians more often than African Americans or Caucasians.</td><td>Prodrug-PM cell. (T) "requiring 2C19 for bioactivation to active drug ... and that failing." Conflict: he closed with "failing due to the 2C19 ... UM type"; the slide's reduced-function allele is the PM picture and slide 46 files reduced prodrug activation under PM, so the slides put this case under PM.</td></tr>
 </table>
 
 <div class="ghook"><b>Memory hook</b> One rule fills the grid: more enzyme means more metabolite, so first ask what the metabolite is. Active drug, metabolite inactive: UM lowers effect, PM raises it. Prodrug, metabolite active: UM raises effect, PM lowers it. Induction sits with UM (slide 50). The three polymorphic isoforms all start with 2: 2C9, 2C19, 2D6.</div>
@@ -736,8 +735,8 @@ const GUIDE_HTML = `
 <h5>4. Amines: which nitrogen, which reaction (slides 10&ndash;11)</h5>
 <table class="reftab">
 <tr><th>Which nitrogen</th><th>1&deg; amine</th><th>2&deg;/3&deg; N-methyl or N-ethyl amine</th></tr>
-<tr><td>Slide 10 keys</td><td>oxidative deamination</td><td>N-dealkylation</td></tr>
-<tr><td>An exam written from the slide keys</td><td>deamination to 1&deg;</td><td>3&deg; to 2&deg; to 1&deg; is CYP N-dealkylation</td></tr>
+<tr><td>Slide 10 reaction</td><td>oxidative deamination</td><td>N-dealkylation</td></tr>
+<tr><td>Slide 10 outcome</td><td>deamination to 1&deg;</td><td>3&deg; to 2&deg; to 1&deg; is CYP N-dealkylation</td></tr>
 </table>
 <ul>
 <li>(T) He widened the first: a tertiary amine "also can give you this outcome [the aldehyde]. So don't look for simply plain NH<sub>2</sub>."</li>
@@ -826,7 +825,7 @@ const GUIDE_HTML = `
 
 <div class="gtell"><b>Tell apart</b><ul>
 <li>Amidase (CE) vs beta-lactamase: the beta-lactam ring of antibiotics is opened by a lactamase, not to be called a CE (point 3).</li>
-<li>1&deg; vs 3&deg; amine: slide 10 keys oxidative deamination (to the aldehyde) to 1&deg;; N-dealkylation stepping 3&deg; to 2&deg; to 1&deg; is CYP (point 4).</li>
+<li>1&deg; vs 3&deg; amine: slide 10 gives oxidative deamination (to the aldehyde) to 1&deg;; N-dealkylation stepping 3&deg; to 2&deg; to 1&deg; is CYP (point 4).</li>
 <li>ALDH vs AKR on a carbonyl: acid product, aldehyde dehydrogenase; alcohol product, keto reductase (point 1, carbonyls).</li>
 <li>Sulfotransferase vs sulfatase: STs add a sulfate to -OH with PAPS, phase 2 (point 8); sulfatases hydrolyse a sulfate ester back to the alcohol (point 1, sulfates).</li>
 <li>Catechol vs plain alcohol under phase 2: the catechol is methylated; a plain alcohol is sulfated or glucuronidated, not methylated (point 8).</li>
@@ -915,7 +914,7 @@ const GUIDE_HTML = `
 <h5>4. Drugs with a significant first-pass effect (slide 36 figure)</h5>
 <ul>
 <li>Three labelled structures under one bullet, "Examples of Drugs with significant 1st pass effect".</li>
-<li>Buccal is the slide's word, sublingual his; the slide's is keyed.</li>
+<li>Buccal is the slide's word, sublingual his.</li>
 </ul>
 </div>
 <table class="reftab">
@@ -998,7 +997,7 @@ const GUIDE_HTML = `
 <li>(T) "will turn the babies gray ... this UGT complement is lacking."</li>
 <li>The slide prints "Low CPY219 - avoid Omeprazole".</li>
 <li>(T) he corrected it: "2C19. OK, so correct that, please."</li>
-<li>Low CYP2C19 is keyed.</li>
+<li>So the slide means low CYP2C19.</li>
 </ul>
 </div>
 
@@ -1029,11 +1028,10 @@ const GUIDE_HTML = `
 <ul>
 <li>They dictate DM differences within and across species and influence enzyme activity and therapeutic efficacy.</li>
 <li>Printed key polymorphic CYPs: 2A6, 2C9, 2C19, 2D6.</li>
-<li>(T) "Please take out 2A6 here ... those are the ones I'm asking you to remember," so 2C9, 2C19 and 2D6 are keyed; 2A6 stays printed.</li>
+<li>(T) "Please take out 2A6 here ... those are the ones I'm asking you to remember," so the ones to remember are 2C9, 2C19 and 2D6; 2A6 is still printed on the slide.</li>
 <li>CYP2D6 phenotypes: PM, IM, UM, EM.</li>
 <li>(T) IM is "like normal metabolizer".</li>
 <li>The textbook convention makes EM normal.</li>
-<li>An exam from these lectures keys IM = normal unless the stem defines EM as normal.</li>
 </ul>
 </div>
 
@@ -1082,7 +1080,7 @@ const GUIDE_HTML = `
 <li>A stem names the isoform, and the answer follows the list that names that isoform.</li>
 <li>(T) "Take a hold of this and bank it, right? Carry this with you."</li>
 <li>Conflict: ritonavir is printed as an inducer (slide 54 figure) while "Protease inhibitors" sit on both inhibitor lists (L13 slide 32, slide 60 figure).</li>
-<li>An exam keys the class name as inhibitors and ritonavir, printed only on slide 54, as an inducer.</li>
+<li>So the class, protease inhibitors, is listed with the inhibitors, and ritonavir, printed only on slide 54, with the inducers.</li>
 </ul>
 </div>
 <table class="reftab">
@@ -1124,7 +1122,7 @@ const GUIDE_HTML = `
 <li>&uarr; systemic tyramine, due to inhibition of its metabolic inactivation by MAOs, can precipitate a fatal hypertensive crisis.</li>
 <li>(T) The "cheese crisis": "you want the monoamine oxidases to be left alone."</li>
 <li>(T) He cited St. John's Wort, "over the counter," as an MAO inhibitor.</li>
-<li>The printed lists (L13 slide 32, L14 slide 54 figure) file it as an inducer, which is what an exam keys.</li>
+<li>The printed lists (L13 slide 32, L14 slide 54 figure) file it as an inducer.</li>
 </ul>
 </div>
 
@@ -1176,10 +1174,10 @@ const GUIDE_HTML = `
 <ul>
 <li>Albumin vs &alpha;-1 acid glycoprotein: weak acids bind albumin, weak bases bind &alpha;-1 acid glycoprotein (slide 38).</li>
 <li>CYP3A7 vs CYP3A4: the fetal isoform printed on slide 45 is 3A7.</li>
-<li>IM vs EM as the normal phenotype: these lectures make IM normal, the textbook convention EM; an exam from these lectures keys IM unless the stem defines EM as normal (point 14).</li>
+<li>IM vs EM as the normal phenotype: these lectures make IM normal, the textbook convention EM (point 14).</li>
 <li>Inducer list vs inhibitor list: ritonavir and St Johns Wort are printed as inducers (slide 54 figure); azoles, macrolides, cimetidine, quinidine, omeprazole are inhibitors (slide 60 figure).</li>
 <li>Hyperthyroidism vs the other disease rows: the one row that raises DME activity (slide 43).</li>
-<li>Buccal vs sublingual: buccal is the slide's word for nitroglycerin and is keyed (slide 36 figure).</li>
+<li>Buccal vs sublingual: buccal is the slide's word for nitroglycerin, sublingual his (slide 36 figure).</li>
 </ul>
 </div>
 
@@ -1629,11 +1627,11 @@ const GUIDE_HTML = `
 <tr><td>Others &mdash; N-OH</td><td>Bioactivated</td><td>Acetylaminofluorene (AAF)</td><td>N-hydroxylation gives N-OH AAF, then sulfation of that hydroxylamine leads to the carcinogen, which complexes with DNA</td><td>44</td></tr>
 </table>
 <div class="gpt">
-<h5>5. Two places where the transcript adds to the slide</h5>
+<h5>5. Two places where the lecture adds to the slide</h5>
 <ul>
 <li>On slide 35 (T) the bay-region epoxide is the dangerous one, the other "is not as dangerous or harmful".</li>
 <li>On slide 43 the figure labels the arrow skin azo-reduction, but (T) "let me not put skin. It could be GI, right, bacteria".</li>
-<li>So the item keys the reaction, not the site.</li>
+<li>So the reaction is the point, not the site.</li>
 </ul>
 </div>
 
@@ -1714,7 +1712,7 @@ const GUIDE_HTML = `
 <ul>
 <li>Slide 55 prints amiodarone cLogP=9.</li>
 <li>(T) "when I saw it, it was 9, it may be 7 to 9".</li>
-<li>An exam from this deck keys 9, and keys why it matters: that cLogP accumulates both parent and des-ethyl metabolite in lung tissue.</li>
+<li>The slide's value is 9, and it matters because it accounts for the build-up of both parent and des-ethyl metabolite in lung tissue.</li>
 </ul>
 </div>
 
