@@ -511,7 +511,7 @@ const GUIDE_HTML = `
 </table>
 
 <div class="gpt">
-<h5>3. The grid: active drug or prodrug, UM or PM (slides 41&ndash;42, pictures)</h5>
+<h5>3. The grid: active drug or prodrug, UM or PM (slides 41&ndash;42)</h5>
 <ul>
 <li>Three rows per slide (increased-functionality, normal, reduced-functionality enzyme), each ending in an exposure.</li>
 <li>(T) "one in the ultra rapid, let's say UM phenotype. And then one in the poor metabolizer phenotype", and of the middle row, "So this is the IM."</li>
@@ -555,7 +555,7 @@ const GUIDE_HTML = `
 </div>
 
 <div class="gpt">
-<h5>6. TRUE/FALSE, the profile is a PM phenotype (slide 46, picture)</h5>
+<h5>6. TRUE/FALSE, the profile is a PM phenotype (slide 46)</h5>
 <ul>
 <li>A table headed Polymorphic enzyme, Decreased clearance, Adverse effects (overdosage), Reduced activation of coadministered prodrug, rows 2C9, 2C19, 2D6, 2A6.</li>
 <li>TRUE: (T) "you see decreased drug clearance, reduced activation. That is a poor metabolizer phenotype."</li>
@@ -578,7 +578,7 @@ const GUIDE_HTML = `
 {{fig:cyp_tramadol_odt|Slide 47, tramadol to ODT by 2D6: a UM has more ODT and less tramadol, a PM the reverse}}
 
 <div class="gpt">
-<h5>8. Pollev-1 (slide 48, picture)</h5>
+<h5>8. Pollev-1 (slide 48)</h5>
 <ul>
 <li>(T) The item read here was the Carla NAT2 question (poll box), set to "move you from thinking that these poor metabolizer phenotypes are only limited to CYPs ... you can have them in phase two enzymes as well."</li>
 </ul>
@@ -598,7 +598,7 @@ const GUIDE_HTML = `
 </table>
 
 <div class="gpt">
-<h5>10. Pollev-2 and Pollev-3 (slides 52&ndash;53, pictures)</h5>
+<h5>10. Pollev-2 and Pollev-3 (slides 52&ndash;53)</h5>
 <ul>
 <li>Titles only.</li>
 <li>(T) One he left, "you can answer this in your own free time"; the other, "Imipramine's indicated metabolism exemplifies", is benzylic carbon oxidation: "that carbon where you see the hydroxy group is directly attached to ... a benzene ring".</li>
@@ -612,7 +612,7 @@ const GUIDE_HTML = `
 <li>(T) "this is an acyl glucuronide ... Why don't I choose [UDPGA, the cofactor]? It's a cofactor. That's not the enzyme."</li>
 <li>Slide 55, electrophilic xenobiotic deactivation: E, GSTs (glutathione S-transferases).</li>
 <li>(T) "GSTs go after ... electrophilic double bonds ... the epoxide ring ... these halogenated compounds."</li>
-<li>Slide 56 (picture), the circled FGs: (T) circle by circle he named a methylating enzyme, STs (sulfotransferases) with UGTs, UGTs with amino-acid conjugation, GSTs, and UGTs with methyltransferases; a student added the amine's third route, N-acetylation, which Lecture 14 slide 30 prints (-NH<sub>2</sub>, N-acetyltransferases).</li>
+<li>Slide 56, the circled FGs: (T) circle by circle he named a methylating enzyme, STs (sulfotransferases) with UGTs, UGTs with amino-acid conjugation, GSTs, and UGTs with methyltransferases; a student added the amine's third route, N-acetylation, which Lecture 14 slide 30 prints (-NH<sub>2</sub>, N-acetyltransferases).</li>
 <li>Which group takes which is Lecture 14 slides 29&ndash;30.</li>
 </ul>
 </div>
@@ -950,7 +950,7 @@ const GUIDE_HTML = `
 </table>
 
 <div class="gpt">
-<h5>7. DME presence and co-factors (slides 41&ndash;42, both pictures)</h5>
+<h5>7. DME presence and co-factors (slides 41&ndash;42)</h5>
 <ul>
 <li>Slide 41 is a tissue expression table.</li>
 <li>(T) The liver has "a lot of enzymes ... more so than in the GI tract ... kidney," while "skeletal muscle, lack of drug metabolising enzymes ... Otherwise, no metabolism occurs."</li>
@@ -1070,7 +1070,6 @@ const GUIDE_HTML = `
 <div class="gpt">
 <h5>18. The lists (slide 54 figure, slide 60 figure)</h5>
 <ul>
-<li>Both are pictures.</li>
 <li>Slide 54 repeats the L13 slide 32 inducer list in a left column.</li>
 <li>Slide 60 repeats the L13 inhibitor list minus Grape Fruit Juice.</li>
 <li>Each adds names on the right.</li>
