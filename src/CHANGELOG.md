@@ -8,6 +8,13 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-18 (pick an exam)
+
+- Topics has an Exam row: pick Exam 1, 2, 3 or 4 to see and practise only that exam's lectures.
+- With an exam picked, the line at the top shows that exam's details and its share of the bank.
+- On a phone the header fits on one row, arrows are drawn, and buttons give a small press.
+- Note boxes have a full outline instead of a stripe down one side.
+
 ## 2026-12-16 (dark mode)
 
 - Dark mode: pick Match device, Light or Dark next to Switch, or in Settings.

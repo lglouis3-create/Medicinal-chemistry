@@ -97,6 +97,18 @@ const COURSE = {
     {id:'PREP', deck:'Ex4-Prep-Work.pdf',              label:'Exam 4 prep sheet',                     prof:'Sikazwe',    exam:4, module:'Drug metabolism'},
   ],
 
+  // What the exam line on Topics says when the Exam filter picks one exam (kit examInfo).
+  // Sources: Exam 1 and 2 details from the 8/20 and 9/4 class recordings; Exam 3 from the
+  // syllabus p.7; Exam 4 is the final below. Details the course material doesn't give are left out.
+  examInfo: {
+    1: {name:'Exam 1', date:'Tue 8/25, 10:00–11:15 am', questions:50,
+        blurb:'25 Yendapally, 25 Sikazwe (as said in the 8/20 class)'},
+    2: {name:'Exam 2', date:'Tuesday, 10:00 am (as said in the 9/4 class; the syllabus lists Fri 9/4, 10:00–11:15)', questions:50,
+        blurb:'Question count as said in the 9/4 class'},
+    3: {name:'Exam 3', date:'Fri 9/11, 10:00–11:15 am'},
+    4: {exam:'final'},
+  },
+
   exams: [
     {id:'final', name:'Exam 4 (cumulative final)', date:'Mon 9/21, 9:00–10:15 am',
      questions:50, minutes:75, sata:8,
@@ -167,5 +179,5 @@ const COURSE = {
     ],
   },
   features: {theme: {version: 'v1'}},   // dark mode, switched on 2026-12-16 on Louis's yes (design check fix 7)
-  kit: {core:'56bc260'},   // lglouis3-create/exam-drill-kit main after pull request #20 (theme)
+  kit: {core:'3f54220'},   // lglouis3-create/exam-drill-kit main after pull request #127 (exam filter; design polish #126)
 };
