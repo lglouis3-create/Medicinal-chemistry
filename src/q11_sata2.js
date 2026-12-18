@@ -157,7 +157,7 @@ QUESTIONS.push(
    why:'Bile is the route for lipid-soluble drugs and their metabolites, slide 16. A small polar drug is filtered by the kidney and never enters the loop.'}],
  teach:[
   {h:'The loop',
-   t:'A drug or a conjugate is secreted into bile by the transporters on slide 17, reaches the intestine, and is reabsorbed into the portal blood, which returns it to the liver. For a glucuronide the step that makes it reabsorbable is on slide 20: β-glucuronidase from the gut microbiota cleaves the sugar off diclofenac, indomethacin and ketoprofen glucuronides and returns the parent acid, which is lipophilic enough to cross back. The 09/17 lecture (transcript) worked ezetimibe the same way: its glucuronide reaches bile, the sugar is cleaved in the intestine, and the parent recycles.'},
+   t:'A drug or a conjugate is secreted into bile by the transporters on slide 17, reaches the intestine, and is reabsorbed into the portal blood, which returns it to the liver. For a glucuronide the step that makes it reabsorbable is on slide 20: β-glucuronidase from the gut microbiota cleaves the sugar off diclofenac, indomethacin and ketoprofen glucuronides and returns the parent acid, which is lipophilic enough to cross back. The 09/17 lecture worked ezetimibe the same way: its glucuronide reaches bile, the sugar is cleaved in the intestine, and the parent recycles.'},
   {h:'Breaking it, and what that is for',
    t:'Oral charcoal or an anion-exchange resin binds the drug in the gut lumen, so the reabsorption step fails and the drug leaves in the feces. That is a treatment: slide 62 lists oral activated charcoal among the toxicity treatments, and the recycling slide is where the mechanism is explained.'}],
  teachImg:'el_ehr',

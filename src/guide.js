@@ -921,7 +921,7 @@ const GUIDE_HTML = `
 <tr><th>Slide 36 figure</th><th>Isoproterenol</th><th>Lidocaine</th><th>Nitroglycerin</th></tr>
 <tr><td>Enzymes</td><td>COMT (catechol-O-methyltransferase) and sulfation</td><td>CYPs and carboxylesterase (CE)</td><td>Glutathione S-transferase (GST)</td></tr>
 <tr><td>Printed route note</td><td>&nbsp;</td><td>"PO ineffective"</td><td>"Bucal Admin."</td></tr>
-<tr><td>Transcript</td><td>(T) "You can't give it orally."</td><td>(T) the CYPs "cleave those ethyl groups," CE "cleaves the amide," so it is injected</td><td>(T) "under the tongue ... You're bypassing the liver."</td></tr>
+<tr><td>What he said</td><td>(T) "You can't give it orally."</td><td>(T) the CYPs "cleave those ethyl groups," CE "cleaves the amide," so it is injected</td><td>(T) "under the tongue ... You're bypassing the liver."</td></tr>
 </table>
 {{fig:fa_route|Slide 36 figure: isoproterenol (COMT/sulfation), lidocaine (CYPs/CE, PO ineffective) and nitroglycerin (GST, buccal administration)}}
 
@@ -1288,8 +1288,8 @@ const GUIDE_HTML = `
 <ul>
 <li>"Not a major route but significant for passing drugs/metabolites to nursing infants".</li>
 <li>"Topotecan (an anti-cancer)"; "Cimetidine (a PPI)".</li>
-<li>The class label for cimetidine is wrong: it is an H<sub>2</sub> antagonist, and the transcript gives no class.</li>
-<li>The transcript names both drugs as breast-milk examples and gives no class; slide 23's "PPI" label is the only class printed.</li>
+<li>The class label for cimetidine is wrong: it is an H<sub>2</sub> antagonist, and in lecture he gave no class.</li>
+<li>In lecture he named both drugs as breast-milk examples and gave no class; slide 23's "PPI" label is the only class printed.</li>
 <li>(T) "for the mammary route, you can have both lipophilic and... polar drugs transferring."</li>
 </ul>
 </div>
