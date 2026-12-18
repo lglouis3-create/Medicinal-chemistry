@@ -486,3 +486,10 @@ list; the three test defects above and `scheduler_test.js`'s fixed file name.
   link and the preview note; the `CLAUDE.md` pin paragraph updated). Rollback: revert f927264.
   "pages build and deployment" for f927264: completed, success (run 42590681999,
   2026-11-09T09:11:39Z). The live page was not opened from this session.
+
+## 2026-12-18 — Explain it step, preview only (task "Add a teach-back step to your drill sites")
+- Louis picked the step's parts (Explain it cards, Connect two ideas, both Claude buttons) and Med Chem as its first course (2026-12-18, in the task thread).
+- Kit pull request lglouis3-create/exam-drill-kit#128: new optional module `explain-it` v1 (off by default, stores nothing).
+- Course branch `claude/explain-it` (a91ab4e): `src/features/explain-it/` (the module's current/), `src/explain_it.js` (seven CYP3A4 cards on guide section gobj-2, every answer from guide.js Lecture 13 Objective 2: slides 14-17, 20, 26, 30-34 and its (T) points), and the module on in `course.js`. Not merged: it waits for Louis's yes.
+- Preview: `preview-explain/` on main, built from that branch (it also carries the Exam filter and design changes waiting in `preview/`), so the design check's `preview/` is not overwritten. Live page unchanged.
+- run_checks.sh on the branch: 14 PASS, 0 FAIL, 27 NOT RUN, 1 REPORT. The 27 NOT RUN: 25 browser checks (this container has no Playwright browser), `cite_check.py` (no lecture PDFs), `state_check.js` (shallow clone). REPORT: `explain_check.js` 363 of 479, as before.
