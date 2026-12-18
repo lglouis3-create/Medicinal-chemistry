@@ -12,6 +12,7 @@ Every update adds its bullets here in the same commit that makes the change.
 
 - Topics has an Exam row: pick Exam 1, 2, 3 or 4 to see and practise only that exam's lectures.
 - With an exam picked, the line at the top shows that exam's details and its share of the bank.
+- SAR, drug–receptor, amino acids, bioisosterism and Absorption I now count toward Exam 2, as the syllabus has it.
 - On a phone the header fits on one row, arrows are drawn, and buttons give a small press.
 - Note boxes have a full outline instead of a stripe down one side.
 
