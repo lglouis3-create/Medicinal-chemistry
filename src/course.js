@@ -69,7 +69,8 @@ const COURSE = {
           'q1_topics.js', 'q2_fgdm.js', 'q3_elimtox.js', 'q4_paths.js',
           'q5_yendapally.js', 'q6_variants.js', 'q7_fgs.js',
           'q8_atlas.js', 'q9_gaps.js', 'q10_sata.js', 'q11_sata2.js',
-          'q12_figures.js', 'q13_quizlet.js', 'q14_tell.js', 'q15_types.js'],
+          'q12_figures.js', 'q13_quizlet.js', 'q14_tell.js', 'q15_types.js',
+          'explain_it.js'],
   output: 'PHAR4342_Final_Drill.html',   // the built file's name (the site serves it under this name)
   atlas: true,                           // this course has a functional-group atlas (atlas.js); a course without one sets false
   professors: ['Sikazwe', 'Yendapally'],
@@ -183,6 +184,8 @@ const COURSE = {
       ['rx_gluc_sulf',           ['UGT', 'STs', 'Morphine 6-O-Glucuronide', 'Labetolol sulfate']],
     ],
   },
-  features: {theme: {version: 'v1'}},   // dark mode, switched on 2026-12-16 on Louis's yes (design check fix 7)
-  kit: {core:'3f54220'},   // lglouis3-create/exam-drill-kit main after pull request #127 (exam filter; design polish #126)
+  features: {theme: {version: 'v1'},   // dark mode, switched on 2026-12-16 on Louis's yes (design check fix 7)
+             'explain-it': {version: 'v1', project: 'Med Chem'},   // Explain it step on guide section gobj-2 (Louis's yes, 2026-12-18; preview first)
+             'reading-layout': {version: 'v1'}},   // tables as cards, long paragraphs as points, (T) as a small tag (Louis's yes, 2026-12-18; preview first)
+  kit: {core:'3f54220'},   // lglouis3-create/exam-drill-kit main after pull request #127 (exam filter; design polish #126); modules explain-it and reading-layout from kit main da398a4
 };
