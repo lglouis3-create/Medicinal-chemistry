@@ -16,10 +16,12 @@
  * with its line; Hide and try again clears ticks and rating; the voice prompt lists the
  * cards not rated Knew with the parts not ticked; a copy button answers with Copied. or
  * the selected-text line; every button is at least 44 px tall; Tell apart and Reference
- * get no block; nothing is written to storage while the step is used; no page error.
+ * get no block; nothing is written to storage while the step is used (the core's own
+ * place-after-reload key, <ns>:place, aside); no page error. With exam-groups on, the
+ * section's row is opened first, as a jump opens it.
  * With chrome and voice off, the Claude part is not drawn.
  *
- *     node features/explain-it/test.js
+ *     node features/explain-it/test.js   (in a course's src/, where the module is copied)
  */
 const fs = require('fs'), path = require('path');
 const L = require(path.join(__dirname, '..', '..', 'check_lib'));
@@ -33,7 +35,7 @@ const FILE = 'xi_test_data.js';
 
 function firstSection(src){
   const g = fs.readFileSync(path.join(src, 'guide.js'), 'utf8');
-  const m = /<section\b[^>]*\bid="([A-Za-z0-9_-]+)"/.exec(g);
+  const m = /<section\b[^>]*\sid="([A-Za-z0-9_-]+)"/.exec(g);
   return m ? m[1] : null;
 }
 const data = (hasOwn, entry) => '/* Medicinal-chemistry\'s CYP3A4 entry, added by the explain-it test */\n' +
@@ -49,7 +51,7 @@ const build = (label, hasOwn, entry, opts) => L.scratchBuild(label, {
   const hasOwn = !!X.XI;
   if(!hasOwn) L.skip('the course\'s own sections', 'course.js lists no data file that declares EXPLAIN_IT');
   else {
-    const miss = X.XI.filter(e => !new RegExp(`<section\\b[^>]*\\bid="${e.section}"`).test(X.G)).map(e => e.section);
+    const miss = X.XI.filter(e => !new RegExp(`<section\\b[^>]*\\sid="${e.section}"`).test(X.G)).map(e => e.section);
     check(!miss.length, `every one of the course's ${X.XI.length} EXPLAIN_IT sections is a section of its guide`, miss.join(', '));
   }
 
@@ -71,7 +73,9 @@ const build = (label, hasOwn, entry, opts) => L.scratchBuild(label, {
   try {
     const {ctx, page, errors} = await L.openPage(browser, s.page);
     await L.tab(page, 'guide');
-    await page.waitForSelector('#v-guide .xi');
+    await page.waitForSelector('#v-guide .xi', {state: 'attached'});
+    /* with exam-groups on, the section is a closed row: open it as a jump does */
+    await page.evaluate(() => { const a = typeof FX !== 'undefined' && FX.api && FX.api('exam-groups'); if(a && a.reveal) a.reveal(document.querySelector('#v-guide .xi')); });
     const where = await page.evaluate(sec => { const b = document.querySelector('#v-guide .xi'), se = b && b.closest('section');
       return {in: se && se.id, last: se && se.lastElementChild === b, cards: b.querySelectorAll('.xi-card').length,
         explain: b.querySelectorAll('.xi-card').length && [...b.querySelectorAll('.xi-top span')].filter(x => /^Question/.test(x.textContent)).length,
@@ -90,7 +94,7 @@ const build = (label, hasOwn, entry, opts) => L.scratchBuild(label, {
     check(shown.ans && shown.text === FIX.cards[0].ans && shown.ticks === FIX.cards[0].pts.length && shown.rate === 3, 'Reveal shows the model answer, the parts to tick and Forgot / Partly / Knew', shown);
 
     await page.evaluate(() => { window.__writes = []; const S = Storage.prototype;
-      for(const f of ['setItem', 'removeItem', 'clear']){ const o = S[f]; S[f] = function(k){ window.__writes.push(f + ':' + k); return o.apply(this, arguments); }; } });
+      for(const f of ['setItem', 'removeItem', 'clear']){ const o = S[f]; S[f] = function(k){ if(!(this === sessionStorage && /:place$/.test(String(k)))) window.__writes.push(f + ':' + k); return o.apply(this, arguments); }; } });
     await btn(0, '[data-xi-tick="0"]');
     await btn(0, '[data-xi-rate="Partly"]');
     const r1 = await page.evaluate(() => ({badge: document.querySelector('#v-guide .xi-card .xi-badge').textContent,
@@ -141,7 +145,7 @@ const build = (label, hasOwn, entry, opts) => L.scratchBuild(label, {
     else {
       const o = await L.openPage(browser, off.page);
       await L.tab(o.page, 'guide');
-      await o.page.waitForSelector('#v-guide .xi');
+      await o.page.waitForSelector('#v-guide .xi', {state: 'attached'});
       const n = await o.page.evaluate(() => ({claude: document.querySelectorAll('#v-guide .xi-claude').length, cards: document.querySelectorAll('#v-guide .xi-card').length}));
       check(n.claude === 0 && n.cards === 7, 'with chrome and voice off the Claude part is not drawn, the cards are', n);
       check(!o.errors.length, 'no page error with the Claude part off', o.errors.slice(0, 3).join(' | '));
