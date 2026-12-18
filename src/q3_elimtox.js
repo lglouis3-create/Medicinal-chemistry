@@ -204,7 +204,7 @@ QUESTIONS.push(
    why:'UDP-glucuronosyltransferase attaches glucuronic acid and does not remove it. The deconjugating enzyme is bacterial and sits in the intestinal lumen, which is why the step happens after biliary excretion rather than in the liver.'}],
  svg:DIA.enterohepatic,
  teach:'This is the chemical detail underneath enterohepatic recycling, and it explains why conjugation does not always finish the job. Phase 2 makes a drug polar so a route can carry it, and biliary transport accepts that polar conjugate readily. In the gut, bacterial glucuronidases reverse the conjugation, and the drug is restored to the lipophilic form that crossed membranes in the first place. The consequence is that Phase 2 metabolism guarantees elimination only if the conjugate survives the intestine. It also explains why altering gut flora, with antibiotics for example, can change the exposure of a recycling drug without any change to hepatic metabolism.',
- cite:'Lecture #15 (MCMet-9_17_2026.pdf) slides 18–20; lecture audio 09/17 (marked)',
+ cite:'Lecture #15 (MCMet-9_17_2026.pdf) slides 18–20; lecture audio 09/17',
  quote:'*Zetia undergoes repeated cycling - long DoA (t1/2= 22-24 h)',
  note:'Slide 19 names the recycling examples as ezetimibe (Zetia), isotretinoin and morphine.'},
 

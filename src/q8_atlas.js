@@ -33,7 +33,7 @@ QUESTIONS.push(
    t:'Alcohol dehydrogenase works by removing a hydrogen from the carbon that holds the OH. A primary alcohol has two hydrogens there and goes to an aldehyde; a secondary alcohol has one and goes to a ketone; a tertiary alcohol carries three carbons on that position and no hydrogen at all, so there is nothing for the enzyme to remove and the reaction cannot run (Lecture 14 slides 22–23; the 09/10 lecture states it as tertiary alcohols are not touched by alcohol dehydrogenase).'},
   {h:'Quaternary alcohol does not exist',
    t:'Four carbons on a carbon use all four of its bonds, leaving nothing for the oxygen to attach to. When the name appears in an answer list it can be struck out before the structure is even read.'}],
- note:'From lecture audio (Mon 08/17, 1:24:19), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
+ note:'In lecture (08/17), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
  cite:'Functional group deck (MCFGs8_1718_26.pdf) slides 24–26 ("ALCOHOLS", "ALCOHOL FG Examples 1" and "2")'},
 
 {id:'fga-2', skill:'read', prof:'Sikazwe', tier:'old', topic:'fgs', sub:'ox', concept:'fgname-secondary-alcohol',
@@ -58,7 +58,7 @@ QUESTIONS.push(
    t:'Alcohol dehydrogenase works by removing a hydrogen from the carbon that holds the OH. A primary alcohol has two hydrogens there and goes to an aldehyde; a secondary alcohol has one and goes to a ketone; a tertiary alcohol carries three carbons on that position and no hydrogen at all, so there is nothing for the enzyme to remove and the reaction cannot run (Lecture 14 slides 22–23; the 09/10 lecture states it as tertiary alcohols are not touched by alcohol dehydrogenase).'},
   {h:'Quaternary alcohol does not exist',
    t:'Four carbons on a carbon use all four of its bonds, leaving nothing for the oxygen to attach to. When the name appears in an answer list it can be struck out before the structure is even read.'}],
- note:'From lecture audio (Mon 08/17, 1:24:19), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
+ note:'In lecture (08/17), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
  cite:'Functional group deck (MCFGs8_1718_26.pdf) slides 24–26 ("ALCOHOLS", "ALCOHOL FG Examples 1" and "2")'},
 
 {id:'fga-3', skill:'read', prof:'Sikazwe', tier:'old', topic:'fgs', sub:'ox', concept:'fgname-tertiary-alcohol',
@@ -83,7 +83,7 @@ QUESTIONS.push(
    t:'Alcohol dehydrogenase works by removing a hydrogen from the carbon that holds the OH. A primary alcohol has two hydrogens there and goes to an aldehyde; a secondary alcohol has one and goes to a ketone; a tertiary alcohol carries three carbons on that position and no hydrogen at all, so there is nothing for the enzyme to remove and the reaction cannot run (Lecture 14 slides 22–23; the 09/10 lecture states it as tertiary alcohols are not touched by alcohol dehydrogenase).'},
   {h:'Quaternary alcohol does not exist',
    t:'Four carbons on a carbon use all four of its bonds, leaving nothing for the oxygen to attach to. When the name appears in an answer list it can be struck out before the structure is even read.'}],
- note:'From lecture audio (Mon 08/17, 1:24:19), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
+ note:'In lecture (08/17), Dr. Sikazwe gives the mechanism in one line: "you can decrease polarity by just increasing how much you cover ... that hydroxy group."',
  cite:'Functional group deck (MCFGs8_1718_26.pdf) slides 24–26 ("ALCOHOLS", "ALCOHOL FG Examples 1" and "2")'},
 
 {id:'fga-4', skill:'read', prof:'Sikazwe', tier:'old', topic:'fgs', sub:'n', concept:'fgname-primary-amine',

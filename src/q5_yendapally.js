@@ -261,7 +261,7 @@ QUESTIONS.push(
  teachImg:'dd_drug_sources',
  cite:'Drug Discovery (082026_Drugdiscovery.pdf) slides 9, 17',
  quote:'Natural products: Plants · Micro organisms · Based on mammalian biochemical pathways · Other sources: Synthetic products',
- note:'The option text was corrected here: slide 9 lists plants, microorganisms and mammalian biochemical pathways, and does not name marine organisms.'},
+ note:'Slide 9 lists plants, microorganisms and mammalian biochemical pathways; it does not name marine organisms.'},
 
 {id:'dr-1', skill:'recall', prof:'Yendapally', tier:'old', topic:'recept', sub:'bonds', concept:'bond-strength-order',
  tags:['ranking','exam-pattern'], source:'slide',

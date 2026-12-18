@@ -605,7 +605,7 @@ const QUESTIONS = [
  stem:'Of the CYP2D6 phenotypes UM, EM, IM and PM, the normal metabolizer is the:',
  options:[
   {t:'Intermediate metabolizer', correct:true,
-   why:'From lecture audio (09/15, walking slide 26): "The intermediate, IM, is the normal metabolizer phenotype. That is where we want people to be." He repeated it on 09/16: "intermediate, which is like normal metabolizer." That is the definition this course examines. The standard pharmacogenomics definition places normal function under extensive metabolizer instead, and the note under this question carries that conflict, but an exam written from these lectures keys IM as the normal one.'},
+   why:'Said in lecture (09/15, slide 26): "The intermediate, IM, is the normal metabolizer phenotype. That is where we want people to be." He repeated it on 09/16: "intermediate, which is like normal metabolizer." That is the definition used in this course. The standard pharmacogenomics definition places normal function under extensive metabolizer instead.'},
   {t:'Extensive metabolizer', correct:false,
    why:'This is the textbook answer, and it is what most pharmacogenomics references say: EM is the normal phenotype and the others are defined against it. It is not what was said in this course. The 09/15 lecture describes EM as behaving like an ultrarapid metabolizer, producing a lot more metabolite. Picking it here means answering from general knowledge rather than from the lecture, which on this one point differ.'},
   {t:'Ultrarapid metabolizer', correct:false,
@@ -614,8 +614,8 @@ const QUESTIONS = [
    why:'Poor metabolizer has the least enzyme function of the four. This is the phenotype that builds up an active parent drug and fails to convert a prodrug. It is the slowest departure from normal, not normal itself.'}],
  teach:'Phenotype alone only tells you whether enzyme activity is higher or lower than normal. To reach a clinical answer you also need to know whether the drug works as given or must be converted first. A poor metabolizer on warfarin over-anticoagulates, because warfarin works as given and is building up. A poor metabolizer on codeine gets no pain relief, because codeine must be converted to morphine and that conversion is not happening. Same phenotype, opposite results.',
  teachImg:'cyp_pm_um_populations',
- note:'Source conflict, stated rather than resolved. Slide 26 lists the four phenotypes with no definitions. The 09/15 and 09/16 lectures both key intermediate metabolizer as the normal phenotype and extensive metabolizer as a fast, high-metabolite one. Standard references (Foye, CPIC) key extensive metabolizer as normal and intermediate as reduced function. Answer this course\'s exam with the lecturer\'s definition; know that a reference outside the course will say the other.',
- cite:'Lecture #13 (MCMet-9_15_2026.pdf) slide 26; lecture audio 09/15 and 09/16 (marked)',
+ note:'Slide 26 lists the four phenotypes with no definitions. The 09/15 and 09/16 lectures both name intermediate metabolizer as the normal phenotype and extensive metabolizer as a fast, high-metabolite one. Standard references (Foye, CPIC) name extensive metabolizer as normal and intermediate as reduced function.',
+ cite:'Lecture #13 (MCMet-9_15_2026.pdf) slide 26; lecture audio 09/15 and 09/16',
  quote:'Polymorphic phenotypes: UM; EM; IM; PM'},
 
 {id:'cyp-p2', skill:'apply', prof:'Sikazwe', tier:'new', topic:'cyp', sub:'poly', concept:'poly-prodrug-direction',

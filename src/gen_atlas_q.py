@@ -38,7 +38,7 @@ SECTIONS = {
   op='count the carbons bonded to the one carbon that carries the OH',
   mis='the carbons of the chain as a whole were counted instead of the carbons '
       'attached to the single carbon holding the hydroxy group',
-  note='From lecture audio (Mon 08/17, 1:24:19), Dr. Sikazwe gives the mechanism '
+  note='In lecture (08/17), Dr. Sikazwe gives the mechanism '
        'in one line: "you can decrease polarity by just increasing how much you '
        'cover ... that hydroxy group."',
   teach=[

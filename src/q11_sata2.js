@@ -29,7 +29,7 @@ QUESTIONS.push(
    why:'A herbal inducer on slide 32; slide 33 gives 1A2, 2C9 and 3A4. Substrate levels fall.'}],
  teach:[
   {h:'The two columns',
-   t:'Slide 32 prints the CYP3A inducers in one column and the inhibitors in the other. Inducers: barbiturates, carbamazepine, phenytoin, rifampin, St John\'s wort, ethanol, tobacco, nevirapine. Inhibitors: clarithromycin, erythromycin, the azole antifungals ketoconazole and itraconazole, cimetidine, the protease inhibitors, grapefruit juice, quinidine, omeprazole. Omeprazole also appears as an inducer of 1A2 and 3A4 on slide 33 and as a 2C19 inhibitor on slide 34, so it is left out of this question.'},
+   t:'Slide 32 prints the CYP3A inducers in one column and the inhibitors in the other. Inducers: barbiturates, carbamazepine, phenytoin, rifampin, St John\'s wort, ethanol, tobacco, nevirapine. Inhibitors: clarithromycin, erythromycin, the azole antifungals ketoconazole and itraconazole, cimetidine, the protease inhibitors, grapefruit juice, quinidine, omeprazole. Omeprazole also appears as an inducer of 1A2 and 3A4 on slide 33 and as a 2C19 inhibitor on slide 34.'},
   {h:'What each column does to a substrate',
    t:'An inhibitor occupies or inactivates the enzyme that is already there, within hours, and the substrate\'s level rises. An inducer raises the amount of enzyme over days, and the substrate\'s level falls. For an active drug, inhibition means toxicity and induction means loss of effect; for a prodrug, both directions reverse, because the metabolite is the active species.'}],
  teachImg:'cyp_ind_inh_lists',
@@ -161,7 +161,7 @@ QUESTIONS.push(
   {h:'Breaking it, and what that is for',
    t:'Oral charcoal or an anion-exchange resin binds the drug in the gut lumen, so the reabsorption step fails and the drug leaves in the feces. That is a treatment: slide 62 lists oral activated charcoal among the toxicity treatments, and the recycling slide is where the mechanism is explained.'}],
  teachImg:'el_ehr',
- cite:'Lecture #15 (MCMet-9_17_2026.pdf) slides 18, 19 and 20; biliary route slide 16; transporters slide 17; lecture audio 09/17 (marked)',
+ cite:'Lecture #15 (MCMet-9_17_2026.pdf) slides 18, 19 and 20; biliary route slide 16; transporters slide 17; lecture audio 09/17',
  quote:'Drugs excreted via bile into the intestine undergo reabsorption ("recycling") prior to fecal elim. · Can be clinically disrupted using PO charcoal or anion exchange resins · Examples: Ezetimibe (Zetia), Isotretinoin, Morphine'},
 
 /* ═══════════ TOXICITY — Lecture 15 ═══════════ */
