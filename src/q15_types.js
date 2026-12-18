@@ -35,7 +35,7 @@ QUESTIONS.push(
   {k:'algebra', t:'[Unionized]/[Ionized] = 10^(−3.5) = 1 / 3162.2777', why:'Undoing the log; the answer key writes the ratio as 1/3162.27.'},
   {k:'setup',   t:'% Ionized = [Ionized] / ([Unionized] + [Ionized]) × 100', why:'Slide 27. With [Unionized] = 1 and [Ionized] = 3162.2777 in the same units, the fraction is 3162.2777 / 3163.2777.'},
   {k:'algebra', t:'% Ionized = 3162.2777 / 3163.2777 × 100 = 99.9684 %', why:'Substituting; the two concentrations share whatever unit was used, so the percentage is unitless.'},
-  {k:'round',   t:'≈ 99.97 % ionized (the answer key prints 99.96 %)', why:'The key\'s 99.96 comes from truncating rather than rounding; either is accepted here within ±0.05.'}],
+  {k:'round',   t:'≈ 99.97 % ionized (the answer key prints 99.96 %)', why:'The key\'s 99.96 comes from truncating rather than rounding.'}],
  note:'The practice answer key prints 99.96%. Carrying the arithmetic through unrounded gives 99.9684%, which rounds to 99.97%. The difference is where the digits were cut, not the method.',
  teach:'Every percent-ionised problem in this course is the same four moves: the equation in her form, isolate the log, undo it to a ratio, convert the ratio to a percentage. The sign of pKa − pH tells you before any arithmetic which form will dominate: negative for an acid means ionised, positive means unionised.',
  cite:'Practice Problem Answers (082726_PracticeProblemAnswers.pdf) slides 1–5; setup in Physicochemical Properties 1 (082726_PhysicochemicalProp1.pdf) slide 27'},

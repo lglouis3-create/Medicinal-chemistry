@@ -9,7 +9,7 @@ QUESTIONS.push(
   {t:'Chemical conversion of a drug into a more polar metabolite', correct:false,
    why:'That is metabolism, Lecture 10. Metabolism changes what the molecule is and usually raises its polarity so that a route can carry it out, but the molecule is still in the body afterwards. Metabolism prepares for elimination without being elimination.'},
   {t:'Reversible movement of drug out of plasma into tissue', correct:false,
-   why:'That is distribution, from Dr. Yendapally\'s the Distribution lecture. It is reversible by definition: drug that moved into fat or muscle returns to plasma as the plasma concentration falls, which is why a highly distributed drug has a long terminal half-life without being cleared any faster.'},
+   why:'That is distribution, from the ADMET: distribution deck (Dr. Yendapally, 09/04). It is reversible by definition: drug that moved into fat or muscle returns to plasma as the plasma concentration falls, which is why a highly distributed drug has a long terminal half-life without being cleared any faster.'},
   {t:'Binding of drug to plasma proteins to prevent activity', correct:false,
    why:'Protein binding is also a distribution phenomenon. It holds drug inside the plasma compartment rather than removing it, and because only unbound drug is filtered at the glomerulus, heavy binding slows elimination instead of accomplishing it.'}],
  svg:DIA.routeRank,
