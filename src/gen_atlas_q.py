@@ -62,7 +62,7 @@ SECTIONS = {
     'aldehyde; a secondary alcohol has one and goes to a ketone; a tertiary '
     'alcohol carries three carbons on that position and no hydrogen at all, so '
     'there is nothing for the enzyme to remove and the reaction cannot run '
-    '(Lecture #14, MCMet-9_16_2026.pdf slides 22–23; the 09/10 lecture states it '
+    '(Lecture 14 slides 22–23; the 09/10 lecture states it '
     'as tertiary alcohols are not touched by alcohol dehydrogenase).'),
    ('Quaternary alcohol does not exist',
     'Four carbons on a carbon use all four of its bonds, leaving nothing for the '
@@ -223,7 +223,7 @@ SECTIONS = {
    ('What they have in common',
     'Both withdraw electron density from whatever they are attached to, so both are '
     'electron-withdrawing groups, both lower the basicity of a nearby amine and both '
-    'raise the acidity of a nearby acid (MCFGs8_1718_26.pdf slide 94).'),
+    'raise the acidity of a nearby acid (functional group deck slide 94).'),
    ('Azo and halogenated hydrocarbon in the same set',
     'An azo group is N=N joining two rings, and any molecule containing one is '
     'coloured red, orange or yellow — prontosil rubrum is the example. A halogenated '
@@ -293,7 +293,7 @@ SECTIONS = {
    ('Why the strain matters in this course',
     'An epoxide is the metabolite formed when a CYP enzyme oxidises an alkene or an '
     'aromatic ring, and its strain is why the product attacks protein and DNA rather '
-    'than leaving the body unchanged (Lecture #15, MCMet-9_17_2026.pdf slides 31–44). '
+    'than leaving the body unchanged (Lecture 15 slides 31–44). '
     'An aziridine is built into several anticancer agents for the same reactivity.'),
    ('Four-membered rings',
     'Azetidine and β-lactam are both four-membered nitrogen rings, and the carbonyl '

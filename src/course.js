@@ -155,6 +155,11 @@ const COURSE = {
       'Introduction to SAR': null,
       'Practice Problem Answers': '082726_PracticeProblemAnswers.pdf',
       'Functional group deck': 'MCFGs8_1718_26.pdf',
+      // explanations name a deck by its lecture rather than its file name (Louis, 2026-12-18),
+      // so these spellings let cite_check.py still check their slide numbers
+      'functional group deck': 'MCFGs8_1718_26.pdf',
+      'Lecture 10': 'MCMet-9_4_26-9_9_26.pdf', 'Lecture 11': 'MCMet-9_10_26.pdf',
+      'Lecture 13': 'MCMet-9_15_2026.pdf', 'Lecture 14': 'MCMet-9_16_2026.pdf', 'Lecture 15': 'MCMet-9_17_2026.pdf',
     },
     explainTerms: [
       ['deloc','delocalis|delocaliz'], ['nucl','nucleophil'], ['elec','electrophil'],

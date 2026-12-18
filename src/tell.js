@@ -2,7 +2,7 @@ const TELL_HTML = `
 <h2>Tell apart</h2>
 <p class="sub">Pairs from lectures 13, 14 and 15 that are easy to mix up. Each row gives the feature that separates them, the usual mix-up, and the slide it comes from.</p>
 
-<h3>Lecture 13 (MCMet-9_15_2026.pdf) &mdash; cytochrome P450</h3>
+<h3>Lecture 13 (09/15) &mdash; cytochrome P450</h3>
 <table class="reftab"><thead><tr><th style="width:22%">Looks alike</th><th>What separates them</th><th style="width:26%">The trap</th><th style="width:9%">Slide</th></tr></thead><tbody>
 <tr><td><b>Expressed</b> in the liver vs <b>metabolises</b> clinical drugs</td><td>Two pies. Slide 14 is the share of the liver's CYP each isoform makes up: CYP2E1 is the largest slice at 21%. Slide 16 is the share of clinical drugs each isoform metabolises: CYP3A4/5 is the largest at 30%. "Expressed" points at the first pie, "metabolises" at the second.</td><td>"CYP3A4 tops both." Slide 30 does say 3A4 is one third of liver CYP and metabolises one third of drugs, but the slide-14 pie gives it 11%. Answer from the pie the question names.</td><td>14, 16, 30</td></tr>
 <tr><td><b>Family</b> vs <b>subfamily</b> vs <b>isoform</b> vs <b>allele</b></td><td>CYP2D6*4: 2 is the family (&gt;40% homology), D the subfamily, 6 the isoform, *4 the allele (T). More than 18 families and more than 40 subfamilies. The subfamily cut-off is printed twice and differently: slide 9 says &gt;55%, slide 19 says &gt;50%; the family cut-off is &gt;40% on both.</td><td>The two homology cut-offs swapped. The 09/15 audio says the percentage itself will not be asked; the level (allele, isoform, subfamily, family) will.</td><td>9, 19</td></tr>
@@ -21,7 +21,7 @@ const TELL_HTML = `
 <tr><td><b>One enzyme</b> vs <b>several enzymes</b> for deactivation (polypharmacy)</td><td>Several is preferable: if one route is blocked by a co-administered drug or is genetically deficient, the others still clear the drug, so its level changes less.</td><td>&mdash;</td><td>45</td></tr>
 </tbody></table>
 
-<h3>Lecture 14 (MCMet-9_16_2026.pdf) &mdash; functional groups, then factors</h3>
+<h3>Lecture 14 (09/16) &mdash; functional groups, then factors</h3>
 <table class="reftab"><thead><tr><th style="width:22%">Looks alike</th><th>What separates them</th><th style="width:26%">The trap</th><th style="width:9%">Slide</th></tr></thead><tbody>
 <tr><td><b>Alkanes</b> vs <b>alkenes</b></td><td>Both are mostly stable in vivo and excreted unchanged. The exceptions differ: alkanes, CYP oxidation; alkenes, CYP oxidation to an epoxide followed by epoxide hydrolase (EH).</td><td>Giving the alkane the epoxide.</td><td>5, 6</td></tr>
 <tr><td>An epoxide's <b>two fates</b></td><td>Hydrolysed by EHs, or conjugated by phase 2 GSTs. Both end the reactivity. Only when both are outrun does the epoxide carbon reach protein or DNA (L15 slides 33, 60).</td><td>Naming only one, or adding a route the slide does not list.</td><td>20</td></tr>
@@ -46,7 +46,7 @@ const TELL_HTML = `
 <tr><td><b>Dietary inducers</b> vs <b>dietary inhibitors</b></td><td>Inducers: indoles from cruciferous vegetables raise 1A1 and 1A2; organosulfur compounds (garlic) raise 1A and 3A plus some phase II; PAHs from smoked or barbecued food and cigarette smoke raise 1A1 and 1A2; dioxins and PCBs raise multiple CYPs and some UGTs. Inhibitor: grapefruit juice furocoumarins (bergamottin, 6',7'-dihydroxybergamottin), mechanism-based inhibitors of 3A4; felodipine levels rise on the slide-66 plot.</td><td>Grapefruit as an inducer.</td><td>56, 57, 58, 62, 63, 66</td></tr>
 </tbody></table>
 
-<h3>Lecture 15 (MCMet-9_17_2026.pdf) &mdash; elimination, then toxicity</h3>
+<h3>Lecture 15 (09/17) &mdash; elimination, then toxicity</h3>
 <table class="reftab"><thead><tr><th style="width:22%">Looks alike</th><th>What separates them</th><th style="width:26%">The trap</th><th style="width:9%">Slide</th></tr></thead><tbody>
 <tr><td><b>Elimination</b> vs <b>metabolism</b></td><td>Elimination is the irreversible physical removal of metabolised and un-metabolised xenobiotics from the body; essential whatever the route of administration; prevents accumulation. Metabolism changes the structure; elimination removes the molecule.</td><td>&mdash;</td><td>5</td></tr>
 <tr><td><b>Renal</b> vs <b>hepatic/biliary</b></td><td>Renal: the primary route for polar, free (unbound) drugs and metabolites; glomerular filtration and active transport; non-polar drugs that reach the urine (phenytoin) are reabsorbed. Examples atenolol, ampicillin, vancomycin. Hepatic/bile/fecal: the primary route for lipid-soluble drugs and metabolites, by active transport; steroids (methylprednisone), digoxin, many anticancer agents.</td><td>Sending a lipophilic drug out through the kidney.</td><td>7, 8, 16</td></tr>

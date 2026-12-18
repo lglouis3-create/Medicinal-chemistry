@@ -2,7 +2,7 @@ const GUIDE_HTML = `
 <h2>Objective guides &mdash; lectures 13, 14, 15</h2>
 <p class="sub">The professor's own learning objectives for lectures 13, 14 and 15, one section per objective, with what the lecture taught for it and the slide it comes from.</p>
 <section class="gobj" id="gobj-1">
-<h3>Lecture 13 (MCMet-9_15_2026.pdf) &mdash; Objective 1 of 3: CYP characteristics, catalytic cycle and reactions</h3>
+<h3>Lecture 13 (09/15) &mdash; Objective 1 of 3: CYP characteristics, catalytic cycle and reactions</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Explain CYP characteristics, cat. cycle, &amp; reactions</b><i>slides 5&ndash;13</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -180,7 +180,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-2">
-<h3>Lecture 13 (MCMet-9_15_2026.pdf) &mdash; Objective 2 of 3: key families, isoforms and their impact on drug metabolism</h3>
+<h3>Lecture 13 (09/15) &mdash; Objective 2 of 3: key families, isoforms and their impact on drug metabolism</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Identify key families/isoforms &amp; impact on DM</b><i>slides 14&ndash;37</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -468,7 +468,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-3">
-<h3>Lecture 13 (MCMet-9_15_2026.pdf) &mdash; Objective 3 of 3: CYP polymorphisms and what they mean for a patient</h3>
+<h3>Lecture 13 (09/15) &mdash; Objective 3 of 3: CYP polymorphisms and what they mean for a patient</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Discuss CYP polymorphisms &amp; DM implications</b><i>slides 38&ndash;59</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -663,7 +663,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-4">
-<h3>Lecture 14 (MCMet-9_16_2026.pdf) &mdash; Objective 1 of 2: what each functional group does under metabolism</h3>
+<h3>Lecture 14 (09/16) &mdash; Objective 1 of 2: what each functional group does under metabolism</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Illustrate select FG biotransformations</b><i>slides 5&ndash;31</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -854,7 +854,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-5">
-<h3>Lecture 14 (MCMet-9_16_2026.pdf) &mdash; Objective 2 of 2: the factors that change how a drug is metabolised</h3>
+<h3>Lecture 14 (09/16) &mdash; Objective 2 of 2: the factors that change how a drug is metabolised</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Explain factors influencing DM</b><i>slides 32&ndash;67</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -1202,7 +1202,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-6">
-<h3>Lecture 15 (MCMet-9_17_2026.pdf) &mdash; Elimination objective 1 of 3: the routes of elimination</h3>
+<h3>Lecture 15 (09/17) &mdash; Elimination objective 1 of 3: the routes of elimination</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Describe routes of drug elimination</b><i>slides 5&ndash;8, 16, 21&ndash;27</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -1375,7 +1375,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-7">
-<h3>Lecture 15 (MCMet-9_17_2026.pdf) &mdash; Elimination objectives 2 and 3 of 3: what changes renal and hepatic elimination; pH trapping and enterohepatic recycling</h3>
+<h3>Lecture 15 (09/17) &mdash; Elimination objectives 2 and 3 of 3: what changes renal and hepatic elimination; pH trapping and enterohepatic recycling</h3>
 <div class="gbar"><span>OBJECTIVES (his slide 4)</span><b>Discuss factors affecting routes of elimination &amp; Explain "pH trapping" and "EH Recycling"</b><i>slides 9&ndash;15, 17&ndash;20</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>
@@ -1549,7 +1549,7 @@ const GUIDE_HTML = `
 </section>
 
 <section class="gobj" id="gobj-8">
-<h3>Lecture 15 (MCMet-9_17_2026.pdf) &mdash; Toxicity, four objectives: causes, mechanisms, organ toxicities, defense</h3>
+<h3>Lecture 15 (09/17) &mdash; Toxicity, four objectives: causes, mechanisms, organ toxicities, defense</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 28)</span><b>Identify causes of toxicity; illustrate metabolism toxicity mechanisms; discuss hepatic/extra-hepatic toxicities; describe toxicity defense approaches</b><i>slides 28&ndash;65</i></div>
 
 <h4>Read this first &mdash; the words on these slides</h4>

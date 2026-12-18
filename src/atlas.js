@@ -423,7 +423,7 @@ const BOARDS = [
           m: () => ring({ n: 4, labels: { 0: "NH" }, subs: { 1: { l: "O", o: 2 } }, wash: [0, 1] }) }
       ] }
   ],
-  note: "<b>All four of ester, carbonate, amide and carbamate are hydrolysed by carboxylesterase (CE) enzymes</b> (MCFGs8_1718_26.pdf slide 52). The ester is cleaved fastest of the four, which is why ester drugs are short-lived and why the amide and carbamate versions exist."
+  note: "<b>All four of ester, carbonate, amide and carbamate are hydrolysed by carboxylesterase (CE) enzymes</b> (functional group deck slide 52). The ester is cleaved fastest of the four, which is why ester drugs are short-lived and why the amide and carbamate versions exist."
 },
 
 /* ────────────────────────────────────────────────────── */

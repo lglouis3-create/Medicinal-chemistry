@@ -72,8 +72,8 @@ const REFERENCE_HTML = `
 <tr><td><b>CYP2D6</b></td><td>2% of liver CYP</td><td>20% of drugs &mdash; the mismatch slide 26 gives as ~3% vs 21%, the reason it causes so many interactions</td></tr>
 </tbody></table>
 <p class="prose">Every slice, for adding up. Slide 14 (liver): 1A2 6, 2A6 10, 2A13 1, 2B6 3, 2C8 12, 2C9 15, 2C19 2, 2D6 2, 2E1 21, 3A4 11, 3A5 3, 3A7 2, 4F 10, other P450s 2 (sum 100). Slide 16 (drugs): 1A2 9, 2A6 3, 2B6 7, 2C8 5, 2C9 13, 2C19 7, 2D6 20, 2E1 3, 2J2 3, 3A4/5 30 (sum 100). Slide 19 adds that families 1, 2 and 3 together metabolise 80% of clinical drugs. One conflict to know: slide 30 says CYP3A4 is one third of liver CYP, while the slide 14 pie gives it 11% (16% for all of CYP3A); the drug-share figure, one third, is the one both slides agree on.</p>
-{{fig:cyp_liver_share|Expression: % of CYP isoforms in human liver, Lecture 13 (MCMet-9_15_2026.pdf) slide 14}}
-{{fig:cyp_drug_share|Workload: % of clinical drugs metabolised by each isoform, Lecture 13 (MCMet-9_15_2026.pdf) slide 16}}
+{{fig:cyp_liver_share|Expression: % of CYP isoforms in human liver, Lecture 13 slide 14}}
+{{fig:cyp_drug_share|Workload: % of clinical drugs metabolised by each isoform, Lecture 13 slide 16}}
 
 <h3>Inducers and inhibitors</h3>
 <table class="reftab"><thead><tr><th>Common inducers</th><th>Common inhibitors</th></tr></thead><tbody>
@@ -165,21 +165,21 @@ Dietary: cruciferous indoles, PAHs from smoked food. Industrial: dioxin, PCBs.</
 <tr><td>Neutral</td><td>Alcohol, ether, ester, amide, ketone, aldehyde, alkene, halide</td><td>Neither donates nor accepts at physiological pH, so ionization does not apply</td></tr>
 <tr><td>Quaternary amine</td><td>N with four substituents</td><td>Permanently charged whatever the pH, so it cannot cross into the CNS passively</td></tr>
 </tbody></table>
-<p class="sub">Physicochemical Properties 1 (082726_PhysicochemicalProp1.pdf) slides 11&ndash;22; the pKa direction rule is on slide 18. Quaternary amine: functional group deck slide 43.</p>
+<p class="sub">Physicochemical Properties 1 slides 11&ndash;22; the pKa direction rule is on slide 18. Quaternary amine: functional group deck slide 43.</p>
 
 <h3>Percent ionization &mdash; the form used in this course</h3>
 <p class="sub">For an acid: <b>pKa = pH + log([Unionized] / [Ionized])</b>. Substitute, solve for the ratio, then convert the ratio to a percentage. A base uses the same equation with the ratio inverted.</p>
-{{fig:pp_ionization_worked|Aspirin worked in full, 082726_PracticeProblemAnswers.pdf slide 2}}
+{{fig:pp_ionization_worked|Aspirin worked in full, Practice Problem Answers slide 2}}
 <table class="reftab"><thead><tr><th>Drug</th><th>pKa</th><th>Ratio at pH 7.0</th><th>% ionized</th></tr></thead><tbody>
 <tr><td>Aspirin</td><td>3.5</td><td>1 / 3162.27</td><td>99.96</td></tr>
 <tr><td>Indomethacin</td><td>4.5</td><td>1 / 316.227</td><td>99.68</td></tr>
 <tr><td>Ibuprofen</td><td>5.2</td><td>1 / 63.09</td><td>98.43</td></tr>
 <tr><td>Phenobarbital</td><td>7.4</td><td>2.51 / 1</td><td>28.49</td></tr>
 </tbody></table>
-<p class="sub">082726_PracticeProblemAnswers.pdf slides 1&ndash;5. Phenobarbital's 28.49% comes from rounding 10<sup>0.4</sup> to 2.51 before the final division; carrying 2.5119 through gives 28.47%. Amobarbital, pKa 8.0, is the worked case in Prop 1 slides 29&ndash;30: 100% unionized at pH 2.0 and 80% unionized at pH 7.4.</p>
+<p class="sub">Practice Problem Answers slides 1&ndash;5. Phenobarbital's 28.49% comes from rounding 10<sup>0.4</sup> to 2.51 before the final division; carrying 2.5119 through gives 28.47%. Amobarbital, pKa 8.0, is the worked case in Prop 1 slides 29&ndash;30: 100% unionized at pH 2.0 and 80% unionized at pH 7.4.</p>
 
 <h3>ClogP by fragment sum</h3>
-{{fig:pp_pi_fragments|&pi; values by fragment, 090326_PhysicochemicalProp3.pdf slide 15}}
+{{fig:pp_pi_fragments|&pi; values by fragment, Physicochemical Properties 3 slide 15}}
 <p class="sub">Add one &pi; value per fragment. Ibuprofen on slide 16: six aliphatic carbons (+3.0) + one phenyl (+2.0) + one carboxyl (&minus;0.7) = <b>+4.3</b>. Count only carbons that are not already inside another fragment &mdash; the carboxyl carbon and the six aromatic carbons belong to their own fragments.</p>
 <table class="reftab"><thead><tr><th>Drug pair</th><th>ClogP</th><th>Consequence</th></tr></thead><tbody>
 <tr><td>Enalaprilat &rarr; enalapril (ethyl ester)</td><td>1.17 &rarr; 1.77</td><td>Oral bioavailability 30&ndash;40% &rarr; 50&ndash;70%</td></tr>
@@ -189,25 +189,25 @@ Dietary: cruciferous indoles, PAHs from smoked food. Industrial: dioxin, PCBs.</
 <p class="sub">Physicochemical Properties 3 slides 15&ndash;23. Too hydrophilic gives poor membrane penetration; too lipophilic gives poor aqueous solubility and tissue accumulation.</p>
 
 <h3>Distribution: volume and protein binding</h3>
-{{fig:ad_vd_amiodarone|Amiodarone against chlorpropamide, 090426_Distribution.pdf slide 10}}
+{{fig:ad_vd_amiodarone|Amiodarone against chlorpropamide, Distribution slide 10}}
 <p class="sub">V<sub>d</sub> is a hypothetical volume, not a physical one. A low V<sub>d</sub> means the drug stays in the vascular compartment; a high V<sub>d</sub> means it leaves the blood for tissue. Amiodarone 4620 L / 70 kg, highly lipophilic, taken up by fat, liver, lungs and skin, half-life 40&ndash;55 days. Chlorpropamide 6.8 L / 70 kg, half-life 36 hours.</p>
 <table class="reftab"><thead><tr><th>Binding</th><th>Drugs</th><th>Note</th></tr></thead><tbody>
 <tr><td>Least bound</td><td>Acetaminophen 10&ndash;25%; atenolol 6&ndash;16%</td><td>Little reservoir; free concentration tracks total</td></tr>
 <tr><td>Moderate</td><td>Terbutaline 25%; zidovudine 25&ndash;38%</td><td></td></tr>
 <tr><td>Highly bound</td><td>Furosemide 91&ndash;99%; phenytoin ~90%; ibuprofen &ge;90%</td><td>Displacement and low albumin both raise free drug</td></tr>
 </tbody></table>
-<p class="sub">090426_Distribution.pdf slides 20&ndash;26. Acidic drugs bind serum albumin. Binding is reversible and the bound drug is inert. In hypoalbuminemia the free concentration rises while the measured total can stay in range. Sequestration sites: fat, bone and teeth, the blood&ndash;brain barrier, and plasma protein (slides 16&ndash;18).</p>
+<p class="sub">Distribution slides 20&ndash;26. Acidic drugs bind serum albumin. Binding is reversible and the bound drug is inert. In hypoalbuminemia the free concentration rises while the measured total can stay in range. Sequestration sites: fat, bone and teeth, the blood&ndash;brain barrier, and plasma protein (slides 16&ndash;18).</p>
 
 <h3>Bioisosteres</h3>
 <table class="reftab"><thead><tr><th>Class</th><th>Definition</th><th>Subcategories and examples</th></tr></thead><tbody>
 <tr><td>Classical</td><td>Similar valence electron configurations and atom counts</td><td>Monovalent (F for H), divalent, trivalent, tetrasubstituted, ring equivalents. Ranitidine's furan &rarr; nizatidine's thiazole raised oral bioavailability from ~50% to ~90%. 5-fluorouracil replaces H with F.</td></tr>
 <tr><td>Non-classical</td><td>Do <i>not</i> share valence electron configurations or atom counts, but may still show similar biological activity</td><td>Exchangeable groups: tetrazole for carboxylic acid (losartan); sulfonamide for isoproterenol's <i>m</i>-OH, matched on pKa and hydrogen bonding; sulfhydryl for carboxylic acid (captopril against enalapril and lisinopril). Rings against non-cyclic structures: the triptans.</td></tr>
 </tbody></table>
-{{fig:bi_tetrazole|Tetrazole for carboxylic acid, 082626_Bioisosterism.pdf slide 14}}
-<p class="sub">082626_Bioisosterism.pdf slides 3&ndash;16. Burger's definition: near-equal molecular shapes and volumes, approximately the same electron distribution, similar physical properties, and related biological properties.</p>
+{{fig:bi_tetrazole|Tetrazole for carboxylic acid, Bioisosterism slide 14}}
+<p class="sub">Bioisosterism slides 3&ndash;16. Burger's definition: near-equal molecular shapes and volumes, approximately the same electron distribution, similar physical properties, and related biological properties.</p>
 
 <h3>Stereochemistry</h3>
-{{fig:st_rs_worked|The R/S rule worked through, 081926_Stereochemistry.pdf slide 13}}
+{{fig:st_rs_worked|The R/S rule worked through, Stereochemistry slide 13}}
 <table class="reftab"><thead><tr><th>Term</th><th>Definition</th><th>Note</th></tr></thead><tbody>
 <tr><td>Chiral centre</td><td>An atom carrying four different groups; usually carbon in drugs</td><td>Slide 8</td></tr>
 <tr><td>R / S</td><td>Rank the four groups by atomic number, view from the side opposite the lowest priority, then read 1&rarr;2&rarr;3: clockwise is R, counterclockwise is S</td><td>Slides 9&ndash;13. If the lowest priority points toward you, read the rotation and reverse it.</td></tr>
@@ -219,14 +219,14 @@ Dietary: cruciferous indoles, PAHs from smoked food. Industrial: dioxin, PCBs.</
 <p class="sub">Easson&ndash;Stedman: activity differences between enantiomers follow from a three-point attachment to the receptor, which only one of the pair can make (slides 19&ndash;20).</p>
 
 <h3>Heterocyclic rings by size and heteroatom</h3>
-{{fig:fgd_ring_5_n|Five-sided, one N, MCFGs8_1718_26.pdf slide 76}}
+{{fig:fgd_ring_5_n|Five-sided, one N, functional group deck slide 76}}
 {{fig:fgd_ring_5_2n|Five-sided, two N, slide 79}}
 {{fig:fgd_ring_6_n|Six-sided, one N, slide 82}}
 {{fig:fgd_ring_6_2n_1|Six-sided, two N, slide 83}}
-<p class="sub">MCFGs8_1718_26.pdf slides 73&ndash;88. Saturated versus aromatic is the distinction the questions keep returning to: pyrrole against pyrrolidine, pyridine against piperidine, pyrazine against piperazine. The aromatic ring's nitrogen lone pair is tied up in the ring system, which is why it is far less basic than the saturated equivalent.</p>
+<p class="sub">Functional group deck slides 73&ndash;88. Saturated versus aromatic is the distinction the questions keep returning to: pyrrole against pyrrolidine, pyridine against piperidine, pyrazine against piperazine. The aromatic ring's nitrogen lone pair is tied up in the ring system, which is why it is far less basic than the saturated equivalent.</p>
 
 <h3>Electron-donating and electron-withdrawing groups</h3>
-{{fig:fgd_edg_ewg|EDGs against EWGs, MCFGs8_1718_26.pdf slide 94}}
+{{fig:fgd_edg_ewg|EDGs against EWGs, functional group deck slide 94}}
 <p class="sub">An electron-withdrawing group next to an acidic proton stabilises the anion left behind, so it lowers the pKa and strengthens the acid. An electron-donating group does the reverse. The same logic explains why an aryl amine is weakly basic: the ring draws the nitrogen's lone pair away, so it is less available to accept a proton.</p>
 
 `;
