@@ -1,6 +1,6 @@
 const GUIDE_HTML = `
 <h2>Objective guides &mdash; lectures 13, 14, 15</h2>
-<p class="sub">One section per objective on the professor's own objectives slides: the words on the slides, the points in slide order with what he said in lecture marked (T), the pairs that get swapped and what separates them, his poll or practice item on that objective, and how he asks it. Every number is tied to a slide or to the lecture audio. Nothing here is scored.</p>
+<p class="sub">The professor's own learning objectives for lectures 13, 14 and 15, one section per objective, with what the lecture taught for it and the slide it comes from.</p>
 <section class="gobj" id="gobj-1">
 <h3>Lecture 13 (MCMet-9_15_2026.pdf) &mdash; Objective 1 of 3: CYP characteristics, catalytic cycle and reactions</h3>
 <div class="gbar"><span>OBJECTIVE (his slide 4)</span><b>Explain CYP characteristics, cat. cycle, &amp; reactions</b><i>slides 5&ndash;13</i></div>

@@ -1,6 +1,6 @@
 const REFERENCE_HTML = `
 <h2>Reference</h2>
-<p class="sub">The tables the questions keep coming back to. Nothing here is scored.</p>
+<p class="sub">Tables that put facts from across the lectures side by side, with the slide each comes from.</p>
 
 <h3>Phase 2: group → enzyme → cofactor → conjugate</h3>
 <table class="reftab"><thead><tr>
