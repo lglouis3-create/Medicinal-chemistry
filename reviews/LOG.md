@@ -496,3 +496,7 @@ list; the three test defects above and `scheduler_test.js`'s fixed file name.
 
 ## 2026-12-18 (Explain it preview rebuilt)
 - preview-explain/ rebuilt from branch claude/explain-it after two independent reviews of the kit module (heading levels, folded exam rows, copy fallback, focus, plain-text rule). Live page and preview/ unchanged. Checks: run_checks.sh 14 PASS, 0 FAIL, 1 REPORT (explain_check 363 of 479, unchanged); browser checks NOT RUN here (no browser in this container), they run in the kit's CI.
+
+## 2026-12-18 (preview: wording, reading layout, Explain it)
+- preview/ built from branch claude/medchem-update (27bff1f): wording cleaned (branch claude/clean-wording: tab intros, deck file names, process and checking notes, exam-writing wording; change list in the project files, medchem-wording-changes-2026-12-18.md), kit module reading-layout v1 (tables as cards, long paragraphs as points, (T) as a small "said in lecture" tag) and explain-it v1, on Louis's yes of 2026-12-18. preview-explain/ removed (the Explain it step is in preview/). Exam folders (exam-groups) left out: Guides and Tell apart hold only Exam 4 (Lectures 13-15), so one folder would add a tap without helping navigation. Live page unchanged.
+- Checks on the branch: run_checks.sh 14 PASS, 0 FAIL, 1 REPORT (explain_check 363 of 479, unchanged); browser checks NOT RUN here (no browser); the two modules' browser tests passed in the kit's CI on Med Chem excerpts.
