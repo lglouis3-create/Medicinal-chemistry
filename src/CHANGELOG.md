@@ -8,6 +8,11 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-21 (Lecture 13 explanations)
+
+- 13 CYP450 questions now open each answer with its slide or Dr. Sikazwe's 9/15 words.
+- Wrong answers in those questions now name the mix-up behind them.
+
 ## 2026-12-18 (pick an exam)
 
 - Topics has an Exam row: pick Exam 1, 2, 3 or 4 to see and practise only that exam's lectures.

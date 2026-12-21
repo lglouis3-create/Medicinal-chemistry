@@ -1,0 +1,748 @@
+[
+ {
+  "deck": "l13",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title",
+  "notes": "Title page: course, lecture number and lecturer. Nothing to explain."
+ },
+ {
+  "deck": "l13",
+  "page": 2,
+  "kind": "skip",
+  "title": "ADMET lecture list",
+  "notes": "Running list of the six absorption, distribution, metabolism, elimination and toxicity (ADMET) lectures with CYP450 marked as the current one; navigation only."
+ },
+ {
+  "deck": "l13",
+  "page": 3,
+  "kind": "skip",
+  "title": "Readings",
+  "notes": "Reading page (Foye chapter 3, Guengerich chapter link) beside a ribbon structure of a CYP; no teaching point beyond the reading list."
+ },
+ {
+  "deck": "l13",
+  "page": 4,
+  "kind": "content",
+  "title": "Objectives",
+  "lines": [
+   "The lecture has three aims: explain the characteristics of cytochrome P450 (CYP) enzymes, their catalytic cycle and the reactions they carry out.",
+   "It then identifies the key CYP families and isoforms and what each means for drug metabolism (DM).",
+   "Finally it discusses CYP polymorphisms, inherited differences in these enzymes, and what they mean for drug metabolism."
+  ],
+  "said": "In class, Dr. Sikazwe said what is learned about CYPs carries over to the other enzyme families, which is why the lecture studies this one family in detail.",
+  "cite": "slide 4; lecture 9/15",
+  "notes": "Checked against the printed objectives; the transcript opening (nomenclature, catalytic cycle, polymorphisms) follows the same order."
+ },
+ {
+  "deck": "l13",
+  "page": 5,
+  "kind": "content",
+  "title": "CYPs handle body chemicals and foreign chemicals",
+  "lines": [
+   "CYP enzymes metabolize endobiotics, the body's own molecules: cholesterol, steroids, bile acids, vitamin D, fatty acids, retinoic acid and arachidonic acid.",
+   "They also metabolize xenobiotics, molecules from outside the body: drug molecules, chemical pollutants, household and agricultural pesticides, and dietary chemicals.",
+   "Their original role was processing the body's own chemicals; drug metabolism uses the same enzymes."
+  ],
+  "said": "In class, Dr. Sikazwe gave food preservatives as an example of the dietary chemicals CYPs metabolize.",
+  "cite": "slide 5; lecture 9/15",
+  "notes": "Line 3 paraphrases the transcript (\"they were more aligned with processing the chemicals, natural chemicals that we have in our bodies\"). The transcript says \"antibiotics\" where the slide says endobiotic; the caption garbled the word, the slide wording is used."
+ },
+ {
+  "deck": "l13",
+  "page": 6,
+  "kind": "content",
+  "title": "CYPs carry most drug metabolism",
+  "lines": [
+   "In the pie of drug-metabolizing enzymes, P450 (CYP) enzymes account for 74% of drug metabolism.",
+   "The next largest share is the phase II enzyme UDP-glucuronosyltransferase (UGT) at 15%, then esterases at 9%; flavin-containing monooxygenase (FMO), N-acetyltransferase (NAT) and monoamine oxidase (MAO) are 1% each.",
+   "Because CYPs dominate both phase I and the two phases together, they are the enzyme family a clinician has to know first."
+  ],
+  "cite": "slide 6; lecture 9/15",
+  "notes": "Percentages read from the pie. The transcript says \"close to 80%\"; the pie prints 74%, used here."
+ },
+ {
+  "deck": "l13",
+  "page": 7,
+  "kind": "content",
+  "title": "CYPs also bioactivate",
+  "lines": [
+   "Metabolism does not always inactivate a molecule: some reactions bioactivate it, for example turning a procarcinogen into a carcinogen.",
+   "In the pie of enzymes behind these bioactivations, P450 enzymes account for 66%; sulfotransferase (SULT) 13%, aldo-keto reductase (AKR) 8%, N-acetyltransferase (NAT) 7%, other 4%, cyclooxygenase (COX) 2% and flavin-containing monooxygenase (FMO) 1%.",
+   "So the same enzymes that clear most drugs also produce most toxic and carcinogenic metabolites."
+  ],
+  "said": "In class, Dr. Sikazwe said the default assumption that metabolism means inactivation is not true in all cases, and that the pie charts only need to be read for which enzyme is the largest.",
+  "cite": "slide 7; lecture 9/15",
+  "notes": "Percentages read from the pie; 66% also said in the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 8,
+  "kind": "content",
+  "title": "What the name cytochrome P450 means",
+  "lines": [
+   "\"Cyto\" means cell bound: the enzymes sit inside cells, attached to membranes.",
+   "\"Chrome\" refers to the heme pigment, a porphyrin ring holding iron, that colors the enzyme.",
+   "\"P450\" comes from the complex the enzyme forms with carbon monoxide (CO), which absorbs light most strongly at 450 nm; that peak identifies the enzyme in a tissue sample.",
+   "CYP450 (cytochrome P450) is the root name shared by every member of the superfamily."
+  ],
+  "said": "In class, Dr. Sikazwe stressed that the gas is carbon monoxide, not carbon dioxide or carbonate.",
+  "cite": "slide 8; lecture 9/15",
+  "notes": "The tissue-identification point paraphrases the transcript (liver cells exposed to carbon monoxide, peak at 450 nm shows the enzyme is present)."
+ },
+ {
+  "deck": "l13",
+  "page": 9,
+  "kind": "content",
+  "title": "Reading a CYP name: CYP2D6*4",
+  "lines": [
+   "In CYP2D6*4, \"CYP\" is the root name, cytochrome P450.",
+   "The number 2 is the gene family (more than 40% amino acid sequence match); the letter D is the subfamily (more than 55% match on the slide).",
+   "The final number 6 names the isoform, or isoenzyme: a structurally similar enzyme with a different amino acid sequence.",
+   "A star and number after the isoform, here *4, names an allele, a gene variant; alleles are what sort people into poor, intermediate and ultrarapid metabolizers."
+  ],
+  "said": "In class, Dr. Sikazwe said he will not ask for homology percentages, but will ask whether a given name is a family, subfamily, isoform or allele.",
+  "cite": "slide 9; lecture 9/15",
+  "notes": "Slide 9 prints >55% for the subfamily; slide 19 prints >50%. Both kept as printed on their own slides. The allele and phenotype link is from the transcript (\"that is the variant, the gene variant ... poor metabolizer, rapid metabolizer\")."
+ },
+ {
+  "deck": "l13",
+  "page": 10,
+  "kind": "content",
+  "title": "Where CYPs are and what their active site holds",
+  "lines": [
+   "CYPs are in the endoplasmic reticulum (ER), mostly of liver cells but also of other cells.",
+   "They are membrane-bound proteins, sitting in a lipophilic environment.",
+   "The catalytic site is a porphyrin holding iron (Fe), with a cysteine bound to the iron; this makes CYPs metalloproteins.",
+   "The complex of CYP with carbon monoxide (CO) absorbs light at 450 nm."
+  ],
+  "cite": "slide 10; lecture 9/15",
+  "notes": "Metalloprotein and lipophilic environment from the transcript. Transcript says the resting iron is ferric (iron 3) and that a drug binds by displacing water; kept for slide 11."
+ },
+ {
+  "deck": "l13",
+  "page": 11,
+  "kind": "content",
+  "title": "The catalytic cycle, simplified",
+  "lines": [
+   "The overall reaction is R-H + O2, catalyzed by CYP450 with nicotinamide adenine dinucleotide phosphate (NADPH) as the electron source, giving R-OH + H2O: a new functional group (FG) is inserted or unmasked.",
+   "In the cycle, the drug (substrate) binds the resting Fe3+ enzyme; one electron reduces it to Fe2+, which then binds molecular oxygen (O2).",
+   "A second electron and loss of water give a highly oxidized species that transfers oxygen to the substrate; the oxidized substrate is released and the enzyme returns to Fe3+."
+  ],
+  "said": "In class, Dr. Sikazwe said he does not expect the cycle to be memorized, only a picture of it clear enough to follow a conversation about it.",
+  "cite": "slide 11; lecture 9/15",
+  "notes": "Cycle steps read from the drawn cycle and matched to the transcript (iron 3 to iron 2, then molecular oxygen, then release). NADPH = nicotinamide adenine dinucleotide phosphate (reduced); not expanded on the slide."
+ },
+ {
+  "deck": "l13",
+  "page": 12,
+  "kind": "content",
+  "title": "Four steps and four ingredients",
+  "lines": [
+   "Step 1: oxidized (Fe3+) P450 forms a complex with the drug. Step 2: nicotinamide adenine dinucleotide phosphate (NADPH) donates an electron, through CYP450 reductase, to reduce that complex.",
+   "Step 3: NADPH donates another electron to reduce O2 and form an activated oxidized-CYP450 complex. Step 4: the activated oxygen oxidizes the bound drug to form the product.",
+   "The reaction needs four ingredients: CYP450, CYP450 reductase, NADPH (the electron donor) and molecular oxygen (O2).",
+   "Carbon monoxide is not an ingredient; it only identifies the enzyme."
+  ],
+  "said": "In class, Dr. Sikazwe said the four ingredients are the part of the cycle to know, not the whole cycle.",
+  "cite": "slide 12; lecture 9/15",
+  "notes": "Line 4 from the transcript (\"Did I say you need carbon monoxide here? No ... simply for identifying the enzyme\")."
+ },
+ {
+  "deck": "l13",
+  "page": 13,
+  "kind": "content",
+  "title": "Oxidations CYPs carry out",
+  "lines": [
+   "CYPs carry out aromatic hydroxylation and aliphatic hydroxylation, adding an OH group to a ring carbon or a chain carbon.",
+   "They remove small alkyl groups such as methyl from oxygen (O-dealkylation) and from nitrogen (N-dealkylation), releasing formaldehyde (CH2O).",
+   "They also carry out deamination, N-oxidation and sulfoxidation; flavin-containing monooxygenase (FMO) can also oxidize nitrogen and sulfur."
+  ],
+  "said": "In class, Dr. Sikazwe said these are the phase I reactions already covered and that questions will look like the exam ones (aromatic hydroxylation, dealkylation), not a list to recite.",
+  "cite": "slide 13; lecture 9/15",
+  "notes": "Reaction names read from the slide. FMO overlap from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 14,
+  "kind": "content",
+  "title": "CYP isoforms in the human liver",
+  "lines": [
+   "In the human liver the most highly expressed single isoform is CYP2E1 at 21%, followed by CYP2C9 (15%), CYP2C8 (12%) and CYP3A4 (11%).",
+   "CYP2D6 and CYP2C19 are only 2% each; CYP1A2 is 6%.",
+   "Adding the slices by family, the CYP2 isoforms make up most of liver CYP, so CYP2 is the most expressed family."
+  ],
+  "said": "In class, Dr. Sikazwe said a question about the most expressed isoform and one about the most expressed family have different answers, and the family answer needs the slices added.",
+  "cite": "slide 14; lecture 9/15",
+  "notes": "Percentages read from the pie. CYP2 slices sum to 65% (2A6 10, 2B6 3, 2C8 12, 2C9 15, 2C19 2, 2D6 2, 2E1 21). The transcript gives 2E1 at 21% and family 2 as the answer for the family question. Note: slide 30 says 3A4 is one third of liver CYP isoforms, while this pie gives 3A4 11% (3A as a whole 16%); not raised in the lines."
+ },
+ {
+  "deck": "l13",
+  "page": 15,
+  "kind": "content",
+  "title": "CYP isoforms in the small intestine",
+  "lines": [
+   "In the human small intestine, the CYP3A subfamily is 82% of CYP; CYP2C9 is 14%, CYP2C19 2%, CYP2J2 1.4% and CYP2D6 0.7%.",
+   "The small intestine is where most drugs are absorbed, so CYP3A4 there metabolizes a drug before it reaches the systemic circulation (presystemic metabolism) and lowers bioavailability.",
+   "Grapefruit juice inhibits this intestinal CYP3A4."
+  ],
+  "cite": "slide 15; lecture 9/15",
+  "notes": "Percentages from the pie. Presystemic metabolism, bioavailability and grapefruit juice inhibiting 3A4 from the transcript (\"Grapefruit juice inhibits what? 3A4\")."
+ },
+ {
+  "deck": "l13",
+  "page": 16,
+  "kind": "content",
+  "title": "Share of clinical drugs metabolized by each isoform",
+  "lines": [
+   "CYP3A4/5 metabolizes the largest share of clinical drugs, 30%; CYP2D6 is next at 20%, then CYP2C9 at 13%.",
+   "By family, the CYP2 isoforms together metabolize more clinical drugs than CYP3.",
+   "So the answer changes with the level asked: the top isoform is 3A4, the top family is CYP2."
+  ],
+  "said": "In class, Dr. Sikazwe said to read whether a question asks for an isoform, a subfamily or a family before reading the pie.",
+  "cite": "slide 16; lecture 9/15",
+  "notes": "Percentages from the pie (1A2 9, 2A6 3, 2B6 7, 2C8 5, 2C9 13, 2C19 7, 2D6 20, 2E1 3, 2J2 3, 3A4/5 30). The transcript corrects itself mid-sentence and lands on \"the two families\" for the family question."
+ },
+ {
+  "deck": "l13",
+  "page": 17,
+  "kind": "content",
+  "title": "Sample clinical drug substrates",
+  "lines": [
+   "Each isoform has its own set of drug substrates: caffeine and (R)-warfarin under 1A2, bupropion and methadone under 2B6, S-warfarin and the oral hypoglycemics under 2C9, codeine and venlafaxine under 2D6, and the anesthetics under 2E1.",
+   "Some drugs appear under more than one isoform: imipramine is listed under 1A2, 2C19 and 2D6, and caffeine under both 1A2 and 3A4,5,7.",
+   "Most clinical drugs are metabolized by the CYP1, CYP2 and CYP3 families."
+  ],
+  "said": "In class, Dr. Sikazwe said these tables are reference material for later use, not lists to memorize.",
+  "cite": "slide 17; lecture 9/15",
+  "notes": "Names read from the high-resolution render of slide 17. Line 3 from the transcript (\"most of the drugs are going to be metabolized by how many families ... 1 2 3\")."
+ },
+ {
+  "deck": "l13",
+  "page": 18,
+  "kind": "skip",
+  "title": "CYP Family Attributes",
+  "notes": "Section title page."
+ },
+ {
+  "deck": "l13",
+  "page": 19,
+  "kind": "content",
+  "title": "CYP families 1, 2 and 3",
+  "lines": [
+   "CYPs are a supergene family of enzymes, with more than 18 families (over 40% sequence match within a family) and more than 40 subfamilies (over 50% match).",
+   "The course emphasizes the CYP1, CYP2 and CYP3 families because together they metabolize 80% of clinical drugs.",
+   "The isoforms singled out are 1A2, 2A6, 2B6, 2C8, 2C9, 2C19, 2D6, 2E1 and 3A4/3A5."
+  ],
+  "said": "In class, Dr. Sikazwe said the point to carry is that families 1, 2 and 3 metabolize 80% of clinical drugs, and that the isoform list can be misleading at this stage.",
+  "cite": "slide 19; lecture 9/15",
+  "notes": "The transcript says \"more than 20 families ... at least 18\"; the slide's >18 is used. Subfamily homology here (>50%) differs from slide 9 (>55%)."
+ },
+ {
+  "deck": "l13",
+  "page": 20,
+  "kind": "content",
+  "title": "CYP1A2",
+  "lines": [
+   "In the CYP1 family, 1A2 is the main isoform for drug metabolism; it metabolizes aryl amines and heterocyclic compounds (rings that contain a heteroatom).",
+   "Polycyclic aromatic hydrocarbons (PAHs) from tobacco smoke, dioxins and omeprazole induce 1A2, so a patient who smokes can clear 1A2 substrates faster.",
+   "1A2 shows genetic polymorphisms, and its clinically relevant substrates include caffeine, imipramine and haloperidol."
+  ],
+  "said": "In class, Dr. Sikazwe said three facts cover 1A2: it is the key isoform of family 1, it can be induced, and it is polymorphic.",
+  "cite": "slide 20; lecture 9/15",
+  "notes": "Smoking and drug interactions paraphrased from the transcript (\"that question about do you smoke is because we're worried about ... induction\")."
+ },
+ {
+  "deck": "l13",
+  "page": 21,
+  "kind": "content",
+  "title": "CYP1A2 substrates",
+  "lines": [
+   "CYP1A2 metabolizes many more drugs than the three named on slide 20, including acetaminophen, caffeine (N1- and N3-demethylation), clozapine, haloperidol, imipramine, theophylline and R-warfarin.",
+   "Drugs in bold italic are those for which 1A2 carries at least 25% of the metabolism."
+  ],
+  "said": "In class, Dr. Sikazwe said the table comes from Foye and is for reference, not to be itemized.",
+  "cite": "slide 21; lecture 9/15",
+  "notes": "Names read from the high-resolution render. The footnote reads \"CYP1A2 metabolized a minimum of 25% by this isoform\"."
+ },
+ {
+  "deck": "l13",
+  "page": 22,
+  "kind": "content",
+  "title": "CYP2 family and CYP2B6",
+  "lines": [
+   "CYP2 is the largest clinically relevant CYP family, with several isoforms: 2B6, 2C9, 2C19, 2D6 and 2E1.",
+   "CYP2B6 is induced by several drugs and is polymorphic, with polymorphism observed for efavirenz.",
+   "Its substrates are diverse, including bupropion, methadone and insecticides."
+  ],
+  "said": "In class, Dr. Sikazwe said the key aspects of 2B6 are that it is inducible and polymorphic, not its exact substrate examples.",
+  "cite": "slide 22; lecture 9/15",
+  "notes": "Bupropion uses (depression and smoking) and methadone (opioid used in substance-use cessation) are in the transcript but left out of the lines as not needed."
+ },
+ {
+  "deck": "l13",
+  "page": 23,
+  "kind": "content",
+  "title": "CYP2B6 substrates",
+  "lines": [
+   "CYP2B6 substrates range across drug classes and environmental chemicals: bupropion, efavirenz, methadone, cyclophosphamide, ifosfamide, ketamine, propofol and the insecticide carbaryl, among others.",
+   "Meperidine and clopidogrel also appear in the 2B6 list."
+  ],
+  "cite": "slide 23; lecture 9/15",
+  "notes": "Names read from the high-resolution render. Meperidine ties to the case on slide 57."
+ },
+ {
+  "deck": "l13",
+  "page": 24,
+  "kind": "content",
+  "title": "CYP2C9 and CYP2C19",
+  "lines": [
+   "Together CYP2C9 and CYP2C19 metabolize 25% of clinically important drugs.",
+   "CYP2C9 metabolizes (S)-warfarin, tolbutamide and glipizide; phenytoin and (S)-mephenytoin are metabolized by both 2C9 and 2C19.",
+   "Both isoforms are inducible and both are polymorphic."
+  ],
+  "said": "In class, Dr. Sikazwe repeated that the key aspects of 2C9 and 2C19 are that both can be induced and both show genetic polymorphism.",
+  "cite": "slide 24; lecture 9/15",
+  "notes": "Slide spells \"Glipzide\"; written as glipizide."
+ },
+ {
+  "deck": "l13",
+  "page": 25,
+  "kind": "content",
+  "title": "CYP2C8, 2C9 and 2C19 substrates",
+  "lines": [
+   "The 2C subfamily has a long substrate list; 2C8 substrates include paclitaxel and repaglinide, and the 2C9 list runs from celecoxib and diclofenac to glipizide and losartan.",
+   "CYP2C8 is a small part of the 2C picture; the lecture focuses on 2C9 and 2C19."
+  ],
+  "cite": "slide 25; lecture 9/15",
+  "notes": "Names read from the 1200 px render. Line 2 paraphrases the transcript (\"there's a small fraction of the presence of 8, but we are focusing on ... these two\")."
+ },
+ {
+  "deck": "l13",
+  "page": 26,
+  "kind": "content",
+  "title": "CYP2D6",
+  "lines": [
+   "CYP2D6 shows minimal induction, unlike the other isoforms covered, which are inducible.",
+   "It is polymorphic, with four phenotypes: ultrarapid (UM), extensive (EM), intermediate (IM) and poor (PM) metabolizers.",
+   "It is only 3% of liver CYPs yet metabolizes 21% of clinical drugs, such as codeine and venlafaxine; this small amount of enzyme carrying many drugs is why it causes many drug-drug interactions (DDIs).",
+   "It is stereoselective, metabolizing one stereoisomer of a drug differently from the other."
+  ],
+  "said": "In class, Dr. Sikazwe said the main concern is the two extremes, the ultrarapid and the poor metabolizer, because those are where dosing has to change.",
+  "cite": "slide 26; lecture 9/15",
+  "notes": "Transcript describes EM as giving more metabolites than UM and IM as the normal phenotype; that differs from common usage and is not keyed here. The concern sits at the two extremes, UM and PM (transcript)."
+ },
+ {
+  "deck": "l13",
+  "page": 27,
+  "kind": "content",
+  "title": "CYP2D6 substrates",
+  "lines": [
+   "CYP2D6 metabolizes many drugs, including codeine (O-demethylation), tramadol (O-demethylation), oxycodone, dextromethorphan, haloperidol, imipramine and tamoxifen.",
+   "Drugs in bold italic are reported to cause drug-drug interactions."
+  ],
+  "cite": "slide 27; lecture 9/15",
+  "notes": "Names read from the high-resolution render. Tramadol links to the question on slide 47."
+ },
+ {
+  "deck": "l13",
+  "page": 28,
+  "kind": "content",
+  "title": "CYP2E1",
+  "lines": [
+   "CYP2E1 works mainly on environmental chemicals, and ethanol and ketones induce it.",
+   "It is key in the carcinogenicity and toxicity of halogenated hydrocarbons (HCs), and it removes halogens from them.",
+   "It shows genetic polymorphism; its substrates include ethanol, acetaminophen (APAP, in its toxicity) and halogenated hydrocarbons."
+  ],
+  "said": "In class, Dr. Sikazwe said that when ethanol is described as inducing drug-metabolizing enzymes, most of that is CYP2E1, and that 2E1 is where acetaminophen toxicity leads back to.",
+  "cite": "slide 28; lecture 9/15",
+  "notes": "Dehalogenation role from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 29,
+  "kind": "content",
+  "title": "CYP2E1 substrates",
+  "lines": [
+   "CYP2E1 substrates are mostly small solvents and environmental chemicals: acetaminophen (to p-benzoquinoneimine), ethanol (to acetaldehyde), benzene, styrene (epoxidation), halogenated hydrocarbons and the volatile anesthetics.",
+   "It also dehalogenates chloroform and methylene chloride."
+  ],
+  "cite": "slide 29; lecture 9/15",
+  "notes": "Names read from the high-resolution render."
+ },
+ {
+  "deck": "l13",
+  "page": 30,
+  "kind": "content",
+  "title": "CYP3A4",
+  "lines": [
+   "CYP3A4 is the largest clinically relevant isoform: one third of liver CYP isoforms, and it metabolizes one third of drugs.",
+   "It is largely responsible for the first-pass effect and is present in the liver, intestine and lungs.",
+   "Genetic factors are minor, with some individual variability, but induction and inhibition of 3A4 are big issues."
+  ],
+  "said": "In class, Dr. Sikazwe said that at a minimum a drug should be profiled for whether it is a 3A4 substrate and whether it is a 2D6 substrate.",
+  "cite": "slide 30; lecture 9/15",
+  "notes": "Slide 14 pie gives 3A4 11% of liver CYP, which does not match \"1/3\"; the transcript repeats \"a third\". Kept as printed on slide 30; flagged here."
+ },
+ {
+  "deck": "l13",
+  "page": 31,
+  "kind": "content",
+  "title": "CYP3A4 substrates",
+  "lines": [
+   "CYP3A4 has the longest substrate list of any isoform, including azole antifungals, statins such as atorvastatin and simvastatin, calcium channel blockers such as amlodipine and nifedipine, and immunosuppressants such as cyclosporine and tacrolimus.",
+   "Drugs in bold italic are reported to cause drug-drug interactions."
+  ],
+  "cite": "slide 31; lecture 9/15",
+  "notes": "Names read from the high-resolution render."
+ },
+ {
+  "deck": "l13",
+  "page": 32,
+  "kind": "content",
+  "title": "Common CYP3A inducers and inhibitors",
+  "lines": [
+   "Induction or inhibition of CYP3A causes many drug interactions (DIs).",
+   "Common inducers: barbiturates, carbamazepine, phenytoin, rifampin, St John's wort, ethanol, tobacco and nevirapine.",
+   "Common inhibitors: clarithromycin, erythromycin, the azole antifungals ketoconazole and itraconazole, cimetidine, protease inhibitors, grapefruit juice, quinidine and omeprazole."
+  ],
+  "said": "In class, Dr. Sikazwe said to hold on to this table, in particular that azole antifungals and grapefruit juice are inhibitors.",
+  "cite": "slide 32; lecture 9/15",
+  "notes": "Transcript says most of these lists come from 3A4 studies."
+ },
+ {
+  "deck": "l13",
+  "page": 33,
+  "kind": "content",
+  "title": "Other CYP inducers",
+  "lines": [
+   "Many more drugs induce CYPs, and one inducer often acts on several isoforms: rifampin on 2C8, 2C9, 2C19, 2D6, 3A4 and 2B6, and carbamazepine on 1A2, 3A4, 2C8, 2C9, 2D6 and 2B6.",
+   "Non-drug inducers appear too: cigarette smoke, charbroiled meats and polycyclic aromatic hydrocarbons induce 1A1/2, and ethanol induces 2D6 and 2E1."
+  ],
+  "cite": "slide 33; lecture 9/15",
+  "notes": "Read from the slide at 1200 px."
+ },
+ {
+  "deck": "l13",
+  "page": 34,
+  "kind": "content",
+  "title": "Other CYP inhibitors",
+  "lines": [
+   "Inhibitors are listed by isoform from 1A2 to 2D6; the same drug often inhibits several isoforms, as cimetidine does for 1A2, 2C19, 2C9 and 2D6.",
+   "Drugs in bold italic are reported to cause drug-drug interactions."
+  ],
+  "said": "In class, Dr. Sikazwe called these reference tables, not lists to memorize.",
+  "cite": "slide 34; lecture 9/15",
+  "notes": "Read from the slide at 1200 px."
+ },
+ {
+  "deck": "l13",
+  "page": 35,
+  "kind": "content",
+  "title": "CYP3A4 and grapefruit juice interactions",
+  "lines": [
+   "Grapefruit juice (GFJ) inhibits CYP3A4, and the table marks which drugs interact with it (Y), which do not (N) and which are uncertain (?).",
+   "Most calcium channel blockers interact (amlodipine, felodipine, nifedipine), while diltiazem and verapamil are marked N.",
+   "Among statins, atorvastatin, lovastatin and simvastatin interact; fluvastatin and pravastatin are marked N?."
+  ],
+  "said": "In class, Dr. Sikazwe said the yes interactions are the ones to keep in mind and that grapefruit juice has a real role in pharmacotherapy.",
+  "cite": "slide 35; lecture 9/15",
+  "notes": "Read from the slide text layer."
+ },
+ {
+  "deck": "l13",
+  "page": 36,
+  "kind": "content",
+  "title": "CYPs in bioactivation of procarcinogens and toxins",
+  "lines": [
+   "Over 25 years of data, human CYP (hCYP) enzymes account for 66% of the bioactivations of procarcinogens and toxins.",
+   "Among CYPs, 1A1 leads (20%), then 1A2 (17%), 2E1 and 1B1 (11% each) and 3A4 (10%).",
+   "The sequence is procarcinogen, then carcinogen made by an enzyme, then a DNA adduct, then cancer."
+  ],
+  "cite": "slide 36; lecture 9/15",
+  "notes": "Percentages from the two pies. Transcript notes 1A1 leads although it was not discussed earlier."
+ },
+ {
+  "deck": "l13",
+  "page": 37,
+  "kind": "content",
+  "title": "Which CYP bioactivates which carcinogen",
+  "lines": [
+   "CYP1A1 bioactivates benzo[a]pyrene and other polycyclic aromatic hydrocarbons (PAHs).",
+   "CYP1A2 bioactivates aromatic amines such as 4-aminobiphenyl and 2-naphthylamine, heterocyclic amines and aflatoxin B1.",
+   "CYP2E1 bioactivates small solvents such as benzene, styrene, trichloroethylene, carbon tetrachloride and chloroform; CYP3A4 bioactivates aflatoxin B1 and G1."
+  ],
+  "cite": "slide 37; lecture 9/15",
+  "notes": "Read from the slide text layer."
+ },
+ {
+  "deck": "l13",
+  "page": 38,
+  "kind": "content",
+  "title": "Which polymorphisms matter clinically",
+  "lines": [
+   "The table rates the significance of each isoform's polymorphism; CYP2C9, CYP2C19 and CYP2D6 carry the highest rating (+++).",
+   "For these three, the clinical effect is on drug dosage, drug efficacy or response, so a patient's genotype can change the dose.",
+   "CYP2E1, CYP3A4 and CYP3A5 polymorphisms have no conclusive studies."
+  ],
+  "said": "In class, Dr. Sikazwe named 2C9, 2C19 and 2D6 as the most clinically relevant polymorphic isoforms and asked students to carry them forward.",
+  "cite": "slide 38; lecture 9/15",
+  "notes": "Read from the slide at 1200 px."
+ },
+ {
+  "deck": "l13",
+  "page": 39,
+  "kind": "content",
+  "title": "Metabolizer phenotypes across ethnic groups",
+  "lines": [
+   "The frequency of a phenotype differs between ethnic groups: CYP2C19 poor metabolizers (PM) are 2-6% of Caucasians but 18-23% of Japanese.",
+   "CYP2D6 ultrarapid metabolizers (UR) are 20% of Ethiopians, 7% of Hispanics and 1.5% of Scandinavians.",
+   "Non-CYP enzymes vary too: N-acetyltransferase 2 (NAT2) poor acetylators range from 5% of Inuits to 92% of Egyptians."
+  ],
+  "said": "In class, Dr. Sikazwe said even 1% of a population can mean millions of people, which is why genotyping has come to the fore.",
+  "cite": "slide 39; lecture 9/15",
+  "notes": "Read from the slide at 1200 px. The transcript adds a population estimate for Ethiopia; not used, since only the transcript gives it."
+ },
+ {
+  "deck": "l13",
+  "page": 40,
+  "kind": "content",
+  "title": "Effects of CYP2D6 polymorphism",
+  "lines": [
+   "20-30 million people have no CYP2D6 enzymes (poor metabolizers, PMs): drug metabolism is too slow, drug levels are too high at ordinary doses, the risk of adverse drug reactions (ADRs) is high, and prodrugs such as codeine give no response.",
+   "15-20 million people carry CYP2D6 gene duplications (ultrarapid metabolizers, UMs): drug metabolism is too rapid and ordinary doses give no response."
+  ],
+  "said": "In class, Dr. Sikazwe said a patient may simply report that a drug is not working, and the phenotype is one explanation to consider before changing the drug or the dose.",
+  "cite": "slide 40; lecture 9/15",
+  "notes": "Read from the slide."
+ },
+ {
+  "deck": "l13",
+  "page": 41,
+  "kind": "content",
+  "title": "Active drug: exposure by phenotype",
+  "lines": [
+   "When the parent drug is the active compound and metabolism inactivates it, enzyme function sets how much active drug the patient is exposed to.",
+   "With increased-function enzyme (ultrarapid metabolizer, UM), the drug is converted quickly to inactive metabolite and exposure decreases.",
+   "With reduced-function enzyme (poor metabolizer, PM), more parent drug remains and exposure increases; a normal enzyme gives the anticipated exposure."
+  ],
+  "cite": "slide 41; lecture 9/15",
+  "notes": "Read from the diagram; matches the transcript walk-through. \"Active PD\" on the slide is read as the active parent drug, per the diagram legend."
+ },
+ {
+  "deck": "l13",
+  "page": 42,
+  "kind": "content",
+  "title": "Prodrug: exposure by phenotype",
+  "lines": [
+   "When the drug is an inactive prodrug, metabolism makes the active metabolite, so the effect of phenotype runs the other way.",
+   "With increased-function enzyme (ultrarapid metabolizer, UM), the active metabolite forms quickly and exposure increases.",
+   "With reduced-function enzyme (poor metabolizer, PM), little active metabolite forms and exposure decreases."
+  ],
+  "cite": "slide 42; lecture 9/15",
+  "notes": "Read from the diagram; matches the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 43,
+  "kind": "skip",
+  "title": "Practice questions and cases",
+  "notes": "Section title page."
+ },
+ {
+  "deck": "l13",
+  "page": 44,
+  "kind": "content",
+  "title": "Summarizing CYPs",
+  "lines": [
+   "CYPs are the largest drug-metabolizing enzyme family, with their own naming system down to isoform and allele.",
+   "Families 1, 2 and 3 matter most, and within them a few isoforms carry most clinical drugs."
+  ],
+  "cite": "slide 44; lecture 9/15",
+  "notes": "Built from the transcript answer to the slide question (\"The largest drug metabolizing enzyme family ... the 3 families ... 1 2 3\"). The pie on the slide is small and not read for numbers."
+ },
+ {
+  "deck": "l13",
+  "page": 45,
+  "kind": "content",
+  "title": "Why several metabolic routes are better",
+  "lines": [
+   "In polypharmacy, a drug that can be deactivated by several enzymes is preferable to one that depends on a single enzyme.",
+   "If one pathway is inhibited or shut down by another drug, the drug can still be cleared by the others, which reduces drug-drug interactions."
+  ],
+  "cite": "slide 45; lecture 9/15",
+  "notes": "Answer from the transcript (\"you're reducing drug-drug interactions, but ... just in case one of the metabolic pathways is ... shut down\")."
+ },
+ {
+  "deck": "l13",
+  "page": 46,
+  "kind": "content",
+  "title": "Recognizing a poor metabolizer profile",
+  "lines": [
+   "The table lists decreased clearance, adverse effects of overdosage and reduced activation of co-administered prodrugs for CYP2C9, 2C19, 2D6 and 2A6 substrates.",
+   "Decreased clearance and reduced prodrug activation describe a poor metabolizer (PM) phenotype, so the statement is true."
+  ],
+  "cite": "slide 46; lecture 9/15",
+  "notes": "Answer from the transcript (\"decreased drug clearance, reduced activation. That is a poor metabolizer phenotype\")."
+ },
+ {
+  "deck": "l13",
+  "page": 47,
+  "kind": "content",
+  "title": "Tramadol and CYP2D6 phenotype",
+  "lines": [
+   "CYP2D6 O-demethylates tramadol to its major active metabolite, O-desmethyltramadol (ODT).",
+   "In an ultrarapid metabolizer (UM), ODT forms quickly and its levels rise; in a poor metabolizer (PM), ODT levels are low.",
+   "The parent drug moves the opposite way: less tramadol in a UM, more in a PM."
+  ],
+  "said": "In class, Dr. Sikazwe said to read whether the question asks about the metabolite or the parent drug, since the two move in opposite directions.",
+  "cite": "slide 47; lecture 9/15",
+  "notes": "O-demethylation read from the structures (OCH3 to OH) and from slide 27 (tramadol O-demethylation). ODT expansion is not printed on the slide; it follows from the structure. Answer from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 48,
+  "kind": "content",
+  "title": "A poor metabolizer for a phase II enzyme",
+  "lines": [
+   "Poor metabolizer phenotypes are not limited to CYPs: N-acetyltransferase 2 (NAT2), a phase II enzyme, is also polymorphic.",
+   "In a NAT2 poor metabolizer given a narrow therapeutic index NAT2 substrate, the drug is metabolized less, so its levels rise and its adverse effects are high."
+  ],
+  "cite": "slide 48; lecture 9/15",
+  "notes": "Answer from the transcript (\"High adverse effects of T, yes\")."
+ },
+ {
+  "deck": "l13",
+  "page": 49,
+  "kind": "content",
+  "title": "Both phases handle both kinds of molecules",
+  "lines": [
+   "Both phase I and phase II enzymes metabolize endobiotics and xenobiotics, so the statement is true.",
+   "Endobiotics are the body's own molecules, such as steroids and bile acids; xenobiotics come from outside the body, such as drugs and pollutants (slide 5)."
+  ],
+  "cite": "slide 49; lecture 9/15",
+  "notes": "Transcript says \"antibiotics and xenobiotics\"; the caption garbled endobiotics."
+ },
+ {
+  "deck": "l13",
+  "page": 50,
+  "kind": "content",
+  "title": "Induction and the rapid metabolizer phenotype",
+  "lines": [
+   "Enzyme induction raises the amount of enzyme, the same end result as an ultrarapid metabolizer phenotype, so the statement is true.",
+   "The difference is the cause: a rapid metabolizer is born with it, while induction comes from an external stimulus such as a drug.",
+   "Induction takes time because new protein has to be expressed; inhibition acts faster because the inhibitor binds enzyme already present."
+  ],
+  "cite": "slide 50; lecture 9/15",
+  "notes": "All three lines from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 51,
+  "kind": "content",
+  "title": "Phase II enzymes are also inducible and polymorphic",
+  "lines": [
+   "The statement is false: phase I and phase II enzymes can both be induced, both be inhibited and both show genetic polymorphism.",
+   "The N-acetyltransferase 2 (NAT2) poor acetylators on slide 39 and the NAT2 poor metabolizer on slide 48 are phase II examples of polymorphism."
+  ],
+  "cite": "slide 51; lecture 9/15",
+  "notes": "Answer from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 52,
+  "kind": "skip",
+  "title": "Poll: phase II enzymes",
+  "notes": "Poll question (ALDH, EH, COMT, AKR, ADH). Neither the slide nor the 9/15 transcript gives the answer, so no explanation is written."
+ },
+ {
+  "deck": "l13",
+  "page": 53,
+  "kind": "content",
+  "title": "Imipramine: benzylic carbon oxidation",
+  "lines": [
+   "The indicated metabolism of imipramine is benzylic carbon oxidation: the OH is added to a carbon directly attached to a benzene ring.",
+   "It is not aromatic hydroxylation (no OH on the ring itself), not omega oxidation (not at the end of a chain) and not heteroatom oxidation (the oxidized atom is carbon)."
+  ],
+  "cite": "slide 53; lecture 9/15",
+  "notes": "Structure is not on the poll page; the answer and reasoning are from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 54,
+  "kind": "content",
+  "title": "Diclofenac: which phase II family",
+  "lines": [
+   "Diclofenac forms a glucuronide on its carboxylic acid, an acyl glucuronide, so the phase II family is the UDP-glucuronosyltransferases (UGTs).",
+   "UDPGA (uridine diphosphate glucuronic acid) is the cofactor, not the enzyme, so it is not the answer."
+  ],
+  "cite": "slide 54; lecture 9/15",
+  "notes": "Answer and cofactor point from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 55,
+  "kind": "content",
+  "title": "Deactivating electrophiles",
+  "lines": [
+   "Glutathione S-transferases (GSTs) are the phase II family essential for deactivating electrophilic xenobiotics.",
+   "GSTs attack electrophilic double bonds, open epoxide rings and displace halogens."
+  ],
+  "cite": "slide 55; lecture 9/15",
+  "notes": "Answer from the transcript."
+ },
+ {
+  "deck": "l13",
+  "page": 56,
+  "kind": "content",
+  "title": "Phase II reactions of the circled groups",
+  "lines": [
+   "The catechol, two adjacent OH groups on the ring, can be methylated by catechol O-methyltransferase, sulfated by sulfotransferases (STs) or glucuronidated by UDP-glucuronosyltransferases (UGTs).",
+   "The carboxylic acid can undergo amino acid conjugation or glucuronidation, and the chloromethyl group (CH2Cl) can be displaced by glutathione through glutathione S-transferases (GSTs).",
+   "The primary alcohol can be glucuronidated, and the amine (NH2) can undergo methylation, glucuronidation or acetylation."
+  ],
+  "said": "In class, Dr. Sikazwe said methylation of a standalone OH is rare; catechol-type OH groups are the special case that methyltransferases act on.",
+  "cite": "slide 56; lecture 9/15",
+  "notes": "Circled groups read from the structure (catechol, CH2OH, NH2, CH2Cl, COOH). The transcript walks through them quickly \"in no particular order\"; the amine line also draws on the functional-group review at the end of the 9/15 transcript (MT, UGT, NAT for amines). Medium confidence: no answer key seen."
+ },
+ {
+  "deck": "l13",
+  "page": 57,
+  "kind": "omit",
+  "title": "Case 1: meperidine",
+  "notes": "Picture not drawn: the PDF copy carries freehand highlighter strokes on this page (personal marks). Content if a clean copy is found: meperidine to normeperidine via 3A4/2B6; half as potent as an analgesic, about 3 times more potent as a convulsant; renal failure raises normeperidine half-life; seizure in a dialysis patient. Transcript: an alteration of drug activity."
+ },
+ {
+  "deck": "l13",
+  "page": 58,
+  "kind": "content",
+  "title": "Case 2: clozapine and induction",
+  "lines": [
+   "Clozapine is a 1A2 and 3A4 substrate; adding rifampicin, an inducer of 1A2 and 3A, lowered clozapine levels and the psychotic symptoms returned until the dose was raised.",
+   "Replacing rifampicin with ciprofloxacin, a 1A2 inhibitor, raised clozapine levels to 60% above the earlier stable level despite a lower dose.",
+   "Induction here acts like an ultrarapid metabolizer phenotype, and inhibition reverses it."
+  ],
+  "cite": "slide 58; lecture 9/15",
+  "notes": "Line 3 paraphrases the transcript (\"similar to ... ultra rapid metabolizer phenotype\"; \"address this induction by using ... an inhibitor\")."
+ },
+ {
+  "deck": "l13",
+  "page": 59,
+  "kind": "content",
+  "title": "Case 3: clopidogrel and CYP2C19",
+  "lines": [
+   "Clopidogrel is a prodrug: CYP2C19 converts it to the active metabolite that inhibits platelets.",
+   "Carriers of a reduced-function 2C19 allele make less active metabolite, get less platelet inhibition and have more major cardiovascular events, including stent thrombosis.",
+   "About 3% (range 2-14%) of people are poor clopidogrel metabolizers, more often Asians; the Food and Drug Administration (FDA) black box warning recommends, but does not mandate, testing."
+  ],
+  "cite": "slide 59; lecture 9/15",
+  "notes": "CONFLICT: the transcript says the failure is \"due to the 2C19 UM type\"; the slide says reduced-function alleles and poor metabolizers, and slide 42 (prodrug, reduced function, decreased exposure) agrees with the slide. The slide is used; flag for Louis. "
+ },
+ {
+  "deck": "l13",
+  "page": 60,
+  "kind": "skip",
+  "title": "Study aid",
+  "notes": "List of topics to review; study guidance, not content."
+ }
+]
