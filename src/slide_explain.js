@@ -10,7 +10,7 @@ const SLIDE_EXPLAIN = {
    "Finally it discusses CYP polymorphisms, inherited differences in these enzymes, and what they mean for drug metabolism."
   ],
   "cite": "slide 4; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said what is learned about CYPs carries over to the other enzyme families, which is why the lecture studies this one family in detail."
+  "said": "Dr. Sikazwe said what is learned about CYPs carries over to the other enzyme families, which is why the lecture studies this one family in detail."
  },
  "l13/5": {
   "title": "CYPs handle body chemicals and foreign chemicals",
@@ -20,7 +20,7 @@ const SLIDE_EXPLAIN = {
    "Their original role was processing the body's own chemicals; drug metabolism uses the same enzymes."
   ],
   "cite": "slide 5; lecture 9/15",
-  "said": "In class, Dr. Sikazwe gave food preservatives as an example of the dietary chemicals CYPs metabolize."
+  "said": "Dr. Sikazwe gave food preservatives as an example of the dietary chemicals CYPs metabolize."
  },
  "l13/6": {
   "title": "CYPs carry most drug metabolism",
@@ -30,7 +30,7 @@ const SLIDE_EXPLAIN = {
    "P450 is the largest slice by far, which is the point of the heading beside the pie: CYPs are key for drug metabolism."
   ],
   "cite": "slide 6; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said CYPs make up most of the phase I drug-metabolizing enzymes, that the UGTs in the pie are phase II enzymes, and that with phase I and phase II enzymes compared together, CYPs are still the largest enzyme family."
+  "said": "Dr. Sikazwe said CYPs make up most of the phase I drug-metabolizing enzymes, that the UGTs in the pie are phase II enzymes, and that with phase I and phase II enzymes compared together, CYPs are still the largest enzyme family."
  },
  "l13/7": {
   "title": "CYPs also bioactivate",
@@ -40,7 +40,7 @@ const SLIDE_EXPLAIN = {
    "So CYPs carry 66% of xenobiotic bioactivations, the largest share of any enzyme in the pie."
   ],
   "cite": "slide 7; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the default assumption that metabolism means inactivation is not true in all cases, and that the pie charts only need to be read for which enzyme is the largest."
+  "said": "Dr. Sikazwe said the default assumption that metabolism means inactivation is not true in all cases, and that the pie charts only need to be read for which enzyme is the largest."
  },
  "l13/8": {
   "title": "What the name cytochrome P450 means",
@@ -51,7 +51,7 @@ const SLIDE_EXPLAIN = {
    "CYP450 (cytochrome P450) is the root name shared by every member of the superfamily."
   ],
   "cite": "slide 8; lecture 9/15",
-  "said": "In class, Dr. Sikazwe stressed that the gas is carbon monoxide, not carbon dioxide or carbonate."
+  "said": "Dr. Sikazwe stressed that the gas is carbon monoxide, not carbon dioxide or carbonate."
  },
  "l13/9": {
   "title": "Reading a CYP name: CYP2D6*4",
@@ -62,7 +62,7 @@ const SLIDE_EXPLAIN = {
    "A star and number after the isoform, here *4, names an allele, a gene variant; alleles are what sort people into poor, intermediate and ultrarapid metabolizers."
   ],
   "cite": "slide 9; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said he will not ask for homology percentages, but will ask whether a given name is a family, subfamily, isoform or allele."
+  "said": "Dr. Sikazwe said he will not ask for homology percentages, but will ask whether a given name is a family, subfamily, isoform or allele."
  },
  "l13/10": {
   "title": "Where CYPs are and what their active site holds",
@@ -82,7 +82,7 @@ const SLIDE_EXPLAIN = {
    "A second electron and loss of water give a highly oxidized species that transfers oxygen to the substrate; the oxidized substrate is released and the enzyme returns to Fe3+."
   ],
   "cite": "slide 11; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said he does not expect the cycle to be memorized, only a picture of it clear enough to follow a conversation about it."
+  "said": "Dr. Sikazwe said he does not expect the cycle to be memorized, only a picture of it clear enough to follow a conversation about it."
  },
  "l13/12": {
   "title": "Four steps and four ingredients",
@@ -93,7 +93,7 @@ const SLIDE_EXPLAIN = {
    "Carbon monoxide is not an ingredient; it only identifies the enzyme."
   ],
   "cite": "slide 12; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the four ingredients are the part of the cycle to know, not the whole cycle."
+  "said": "Dr. Sikazwe said the four ingredients are the part of the cycle to know, not the whole cycle."
  },
  "l13/13": {
   "title": "Oxidations CYPs carry out",
@@ -103,7 +103,7 @@ const SLIDE_EXPLAIN = {
    "They also carry out deamination, N-oxidation and sulfoxidation; flavin-containing monooxygenase (FMO) can also oxidize nitrogen and sulfur."
   ],
   "cite": "slide 13; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said these are the phase I reactions already covered and that questions will look like the exam ones (aromatic hydroxylation, dealkylation), not a list to recite."
+  "said": "Dr. Sikazwe said these are the phase I reactions already covered and that questions will look like the exam ones (aromatic hydroxylation, dealkylation), not a list to recite."
  },
  "l13/14": {
   "title": "CYP isoforms in the human liver",
@@ -113,7 +113,7 @@ const SLIDE_EXPLAIN = {
    "Adding the slices by family, the CYP2 isoforms make up most of liver CYP, so CYP2 is the most expressed family."
   ],
   "cite": "slide 14; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said a question about the most expressed isoform and one about the most expressed family have different answers, and the family answer needs the slices added."
+  "said": "Dr. Sikazwe said a question about the most expressed isoform and one about the most expressed family have different answers, and the family answer needs the slices added."
  },
  "l13/15": {
   "title": "CYP isoforms in the small intestine",
@@ -132,7 +132,7 @@ const SLIDE_EXPLAIN = {
    "So the answer changes with the level asked: the top isoform is 3A4, the top family is CYP2."
   ],
   "cite": "slide 16; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said to read whether a question asks for an isoform, a subfamily or a family before reading the pie."
+  "said": "Dr. Sikazwe said to read whether a question asks for an isoform, a subfamily or a family before reading the pie."
  },
  "l13/17": {
   "title": "Sample clinical drug substrates",
@@ -142,7 +142,7 @@ const SLIDE_EXPLAIN = {
    "Most clinical drugs are metabolized by the CYP1, CYP2 and CYP3 families."
   ],
   "cite": "slide 17; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said these tables are reference material for later use, not lists to memorize."
+  "said": "Dr. Sikazwe said these tables are reference material for later use, not lists to memorize."
  },
  "l13/19": {
   "title": "CYP families 1, 2 and 3",
@@ -152,7 +152,7 @@ const SLIDE_EXPLAIN = {
    "The isoforms singled out are 1A2, 2A6, 2B6, 2C8, 2C9, 2C19, 2D6, 2E1 and 3A4/3A5."
   ],
   "cite": "slide 19; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the point to carry is that families 1, 2 and 3 metabolize 80% of clinical drugs, and that the isoform list can be misleading at this stage."
+  "said": "Dr. Sikazwe said the point to carry is that families 1, 2 and 3 metabolize 80% of clinical drugs, and that the isoform list can be misleading at this stage."
  },
  "l13/20": {
   "title": "CYP1A2",
@@ -162,7 +162,7 @@ const SLIDE_EXPLAIN = {
    "1A2 shows genetic polymorphisms, and its clinically relevant substrates include caffeine, imipramine and haloperidol."
   ],
   "cite": "slide 20; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said three facts cover 1A2: it is the key isoform of family 1, it can be induced, and it is polymorphic."
+  "said": "Dr. Sikazwe said three facts cover 1A2: it is the key isoform of family 1, it can be induced, and it is polymorphic."
  },
  "l13/21": {
   "title": "CYP1A2 substrates",
@@ -171,7 +171,7 @@ const SLIDE_EXPLAIN = {
    "Drugs in bold italic are those for which 1A2 carries at least 25% of the metabolism."
   ],
   "cite": "slide 21; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the table comes from Foye and is for reference, not to be itemized."
+  "said": "Dr. Sikazwe said the table comes from Foye and is for reference, not to be itemized."
  },
  "l13/22": {
   "title": "CYP2 family and CYP2B6",
@@ -181,7 +181,7 @@ const SLIDE_EXPLAIN = {
    "Its substrates are diverse, including bupropion, methadone and insecticides."
   ],
   "cite": "slide 22; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the key aspects of 2B6 are that it is inducible and polymorphic, not its exact substrate examples."
+  "said": "Dr. Sikazwe said the key aspects of 2B6 are that it is inducible and polymorphic, not its exact substrate examples."
  },
  "l13/23": {
   "title": "CYP2B6 substrates",
@@ -199,7 +199,7 @@ const SLIDE_EXPLAIN = {
    "Both isoforms are inducible and both are polymorphic."
   ],
   "cite": "slide 24; lecture 9/15",
-  "said": "In class, Dr. Sikazwe repeated that the key aspects of 2C9 and 2C19 are that both can be induced and both show genetic polymorphism."
+  "said": "Dr. Sikazwe repeated that the key aspects of 2C9 and 2C19 are that both can be induced and both show genetic polymorphism."
  },
  "l13/25": {
   "title": "CYP2C8, 2C9 and 2C19 substrates",
@@ -209,7 +209,7 @@ const SLIDE_EXPLAIN = {
    "Slide 24 describes 2C9 and 2C19 as both inducible and polymorphic, and slide 38 rates their polymorphisms highest (+++), while CYP2C8*3 is rated +."
   ],
   "cite": "slide 25; slides 21, 24, 27, 38; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said 2C8 is a small fraction of the 2C subfamily and the focus is on 2C9 and 2C19."
+  "said": "Dr. Sikazwe said 2C8 is a small fraction of the 2C subfamily and the focus is on 2C9 and 2C19."
  },
  "l13/26": {
   "title": "CYP2D6",
@@ -220,7 +220,7 @@ const SLIDE_EXPLAIN = {
    "Other slides print slightly different figures for 2D6: 2% of liver CYP on the slide 14 pie, 20% of clinical drugs on the slide 16 pie, and 20-30% of drug metabolism in the slide 38 table."
   ],
   "cite": "slide 26; slides 14, 16, 38; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the main concern is the two extremes, the ultrarapid and the poor metabolizer, because those are where dosing has to change."
+  "said": "Dr. Sikazwe said the main concern is the two extremes, the ultrarapid and the poor metabolizer, because those are where dosing has to change."
  },
  "l13/27": {
   "title": "CYP2D6 substrates",
@@ -238,7 +238,7 @@ const SLIDE_EXPLAIN = {
    "It shows genetic polymorphism; its substrates include ethanol, acetaminophen (APAP, in its toxicity) and halogenated hydrocarbons."
   ],
   "cite": "slide 28; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said that when ethanol is described as inducing drug-metabolizing enzymes, most of that is CYP2E1, and that 2E1 is where acetaminophen toxicity leads back to."
+  "said": "Dr. Sikazwe said that when ethanol is described as inducing drug-metabolizing enzymes, most of that is CYP2E1, and that 2E1 is where acetaminophen toxicity leads back to."
  },
  "l13/29": {
   "title": "CYP2E1 substrates",
@@ -257,7 +257,7 @@ const SLIDE_EXPLAIN = {
    "Other slides give different figures for 3A4: 11% of liver CYP on the slide 14 pie, 30% of clinical drugs for 3A4/5 on the slide 16 pie, and 40-45% of drug metabolism in the slide 38 table."
   ],
   "cite": "slide 30; slides 14, 16, 38; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said that at a minimum a drug should be profiled for whether it is a 3A4 substrate and whether it is a 2D6 substrate."
+  "said": "Dr. Sikazwe said that at a minimum a drug should be profiled for whether it is a 3A4 substrate and whether it is a 2D6 substrate."
  },
  "l13/31": {
   "title": "CYP3A4 substrates",
@@ -275,7 +275,7 @@ const SLIDE_EXPLAIN = {
    "Common inhibitors: clarithromycin, erythromycin, the azole antifungals ketoconazole and itraconazole, cimetidine, protease inhibitors, grapefruit juice, quinidine and omeprazole."
   ],
   "cite": "slide 32; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said to hold on to this table, in particular that azole antifungals and grapefruit juice are inhibitors."
+  "said": "Dr. Sikazwe said to hold on to this table, in particular that azole antifungals and grapefruit juice are inhibitors."
  },
  "l13/33": {
   "title": "Other CYP inducers",
@@ -292,7 +292,7 @@ const SLIDE_EXPLAIN = {
    "Drugs in bold italic are reported to cause drug-drug interactions."
   ],
   "cite": "slide 34; lecture 9/15",
-  "said": "In class, Dr. Sikazwe called these reference tables, not lists to memorize."
+  "said": "Dr. Sikazwe called these reference tables, not lists to memorize."
  },
  "l13/35": {
   "title": "CYP3A4 and grapefruit juice interactions",
@@ -302,7 +302,7 @@ const SLIDE_EXPLAIN = {
    "Among statins, atorvastatin, lovastatin and simvastatin interact; fluvastatin and pravastatin are marked N?."
   ],
   "cite": "slide 35; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said the yes interactions are the ones to keep in mind and that grapefruit juice has a real role in pharmacotherapy."
+  "said": "Dr. Sikazwe said the yes interactions are the ones to keep in mind and that grapefruit juice has a real role in pharmacotherapy."
  },
  "l13/36": {
   "title": "CYPs in bioactivation of procarcinogens and toxins",
@@ -330,7 +330,7 @@ const SLIDE_EXPLAIN = {
    "CYP2E1, CYP3A4 and CYP3A5 polymorphisms have no conclusive studies."
   ],
   "cite": "slide 38; lecture 9/15",
-  "said": "In class, Dr. Sikazwe named 2C9, 2C19 and 2D6 as the most clinically relevant polymorphic isoforms and asked students to carry them forward."
+  "said": "Dr. Sikazwe named 2C9, 2C19 and 2D6 as the most clinically relevant polymorphic isoforms and asked students to carry them forward."
  },
  "l13/39": {
   "title": "Metabolizer phenotypes across ethnic groups",
@@ -340,7 +340,7 @@ const SLIDE_EXPLAIN = {
    "Non-CYP enzymes vary too: N-acetyltransferase 2 (NAT2) poor acetylators range from 5% of Inuits to 92% of Egyptians."
   ],
   "cite": "slide 39; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said even 1% of a population can mean millions of people, which is why genotyping has come to the fore."
+  "said": "Dr. Sikazwe said even 1% of a population can mean millions of people, which is why genotyping has come to the fore."
  },
  "l13/40": {
   "title": "Effects of CYP2D6 polymorphism",
@@ -349,7 +349,7 @@ const SLIDE_EXPLAIN = {
    "15-20 million people carry CYP2D6 gene duplications (ultrarapid metabolizers, UMs): drug metabolism is too rapid and ordinary doses give no response."
   ],
   "cite": "slide 40; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said a patient may simply report that a drug is not working, and the phenotype is one explanation to consider before changing the drug or the dose."
+  "said": "Dr. Sikazwe said a patient may simply report that a drug is not working, and the phenotype is one explanation to consider before changing the drug or the dose."
  },
  "l13/41": {
   "title": "Active drug: exposure by phenotype",
@@ -401,7 +401,7 @@ const SLIDE_EXPLAIN = {
    "The parent drug moves the opposite way: less tramadol in a UM, more in a PM."
   ],
   "cite": "slide 47; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said to read whether the question asks about the metabolite or the parent drug, since the two move in opposite directions."
+  "said": "Dr. Sikazwe said to read whether the question asks about the metabolite or the parent drug, since the two move in opposite directions."
  },
  "l13/48": {
   "title": "A poor metabolizer for a phase II enzyme",
@@ -467,7 +467,7 @@ const SLIDE_EXPLAIN = {
    "Two of these match the questions just before it: a carboxylic acid forms an acyl glucuronide through uridine diphosphate (UDP)-glucuronosyltransferases (UGTs), as diclofenac does on slide 54, and glutathione S-transferases (GSTs) displace halogens (slide 55), which applies to the CH2Cl group."
   ],
   "cite": "slide 56; slides 54, 55; lecture 9/15",
-  "said": "In class, Dr. Sikazwe went through the circled groups in no particular order, naming methyltransferases, sulfotransferases (STs), UGTs, amino acid conjugation and GSTs, and said catechol-type OH groups are the special case that methyltransferases act on, while methylation of a standalone OH is rare."
+  "said": "Dr. Sikazwe went through the circled groups in no particular order, naming methyltransferases, sulfotransferases (STs), UGTs, amino acid conjugation and GSTs, and said catechol-type OH groups are the special case that methyltransferases act on, while methylation of a standalone OH is rare."
  },
  "l13/58": {
   "title": "Case 2: clozapine and induction",
@@ -477,7 +477,7 @@ const SLIDE_EXPLAIN = {
    "A second patient given clozapine with another 1A2 inhibitor had an 80% rise in serum clozapine; the case concludes that these data support the role of 1A2 in clozapine metabolism."
   ],
   "cite": "slide 58; lecture 9/15",
-  "said": "In class, Dr. Sikazwe said rifampicin induces the same isoforms that metabolize clozapine, so clozapine is metabolized too fast, similar to an ultrarapid metabolizer phenotype, and that an inhibitor can reverse the induction but adds another drug for the patient."
+  "said": "Dr. Sikazwe said rifampicin induces the same isoforms that metabolize clozapine, so clozapine is metabolized too fast, similar to an ultrarapid metabolizer phenotype, and that an inhibitor can reverse the induction but adds another drug for the patient."
  },
  "l13/59": {
   "title": "Case 3: clopidogrel and CYP2C19",

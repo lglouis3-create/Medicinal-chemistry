@@ -93,7 +93,7 @@ def main():
                 # the said line reports the lecture and may quote study advice; the explanation itself may not
                 if re.search(b, own, re.I): errs.append(f'{where}: matches {b!r}')
             rec = {'title': e['title'], 'lines': lines, 'cite': cite}
-            if said: rec['said'] = said
+            if said: rec['said'] = said[len('In class, '):]   # the viewer prints its own "In class:" label
             out[f'{deck}/{page}'] = rec
     for deck, d in DECKS.items():
         missing = [p for p in range(1, d['pages'] + 1) if (deck, p) not in seen]
